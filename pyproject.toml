@@ -1,0 +1,11 @@
+[project]
+name = "aicuxora-safer"
+version = "0.1.0"
+description = "AICUXORA 2027 Module B SAFER shared contracts"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0,<3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
