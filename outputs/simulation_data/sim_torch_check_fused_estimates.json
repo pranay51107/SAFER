@@ -1,0 +1,2762 @@
+[
+  {
+    "target_id": "target_01",
+    "timestamp": 1,
+    "x": 67.6069,
+    "y": 47.1745,
+    "covariance": [
+      [
+        0.505798,
+        -0.079678
+      ],
+      [
+        -0.079678,
+        0.457272
+      ]
+    ],
+    "uncertainty": 0.9814,
+    "confidence": 0.6,
+    "observation_count": 3,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_03",
+      "agent_07",
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "optical",
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_b997e7e107",
+      "obs_ae4baaedd0",
+      "obs_8ca7c71039"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.2639,
+    "nis_statistic": 1.9417,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_02",
+    "timestamp": 1,
+    "x": 75.0971,
+    "y": 63.4719,
+    "covariance": [
+      [
+        0.640394,
+        0.100995
+      ],
+      [
+        0.100995,
+        0.724022
+      ]
+    ],
+    "uncertainty": 1.1681,
+    "confidence": 0.5011,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_06",
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_6447529a6f",
+      "obs_d34b3e3573"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.8446,
+    "nis_statistic": 3.9282,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_03",
+    "timestamp": 1,
+    "x": 78.91,
+    "y": 64.8427,
+    "covariance": [
+      [
+        0.718532,
+        0.096574
+      ],
+      [
+        0.096574,
+        0.77784
+      ]
+    ],
+    "uncertainty": 1.2233,
+    "confidence": 0.5059,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_07",
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "optical",
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_8230d7e101",
+      "obs_973f9a7f51"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.6772,
+    "nis_statistic": 0.5656,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 1,
+    "x": 46.6094,
+    "y": 42.084,
+    "covariance": [
+      [
+        1.414566,
+        -0.550871
+      ],
+      [
+        -0.550871,
+        1.695018
+      ]
+    ],
+    "uncertainty": 1.7634,
+    "confidence": 0.3324,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_06"
+    ],
+    "source_sensor_types": [
+      "radar"
+    ],
+    "source_observation_ids": [
+      "obs_f44b400966"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 2,
+    "x": 65.1882,
+    "y": 49.2997,
+    "covariance": [
+      [
+        3.042571,
+        -0.114917
+      ],
+      [
+        -0.114917,
+        1.557435
+      ]
+    ],
+    "uncertainty": 2.1448,
+    "confidence": 0.2918,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_03",
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_0e29d2cac6",
+      "obs_558f8fb43c"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.8001,
+    "nis_statistic": 1.097,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_02",
+    "timestamp": 2,
+    "x": 74.9734,
+    "y": 63.1813,
+    "covariance": [
+      [
+        0.692773,
+        0.104078
+      ],
+      [
+        0.104078,
+        0.751328
+      ]
+    ],
+    "uncertainty": 1.2017,
+    "confidence": 0.4651,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_06",
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_e82b607419",
+      "obs_b12a8ea468"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.7378,
+    "nis_statistic": 0.6248,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_03",
+    "timestamp": 2,
+    "x": 78.1382,
+    "y": 65.1099,
+    "covariance": [
+      [
+        0.779965,
+        0.109928
+      ],
+      [
+        0.109928,
+        0.838446
+      ]
+    ],
+    "uncertainty": 1.2722,
+    "confidence": 0.4689,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_06",
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_57d0144b5c",
+      "obs_b6ee738fd8"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.2048,
+    "nis_statistic": 1.8555,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_02",
+    "timestamp": 3,
+    "x": 76.3334,
+    "y": 62.1093,
+    "covariance": [
+      [
+        0.763014,
+        0.083928
+      ],
+      [
+        0.083928,
+        0.761713
+      ]
+    ],
+    "uncertainty": 1.2348,
+    "confidence": 0.4655,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_07",
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "optical",
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_1a2995d32d",
+      "obs_f302a410a6"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.6123,
+    "nis_statistic": 3.2132,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_03",
+    "timestamp": 3,
+    "x": 78.9924,
+    "y": 67.7547,
+    "covariance": [
+      [
+        0.828549,
+        0.099165
+      ],
+      [
+        0.099165,
+        0.875476
+      ]
+    ],
+    "uncertainty": 1.3054,
+    "confidence": 0.4338,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_07",
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "optical",
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_684aa89249",
+      "obs_c269979b94"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.7554,
+    "nis_statistic": 0.7762,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 3,
+    "x": 46.6943,
+    "y": 43.1528,
+    "covariance": [
+      [
+        1.61237,
+        -0.458971
+      ],
+      [
+        -0.458971,
+        1.528136
+      ]
+    ],
+    "uncertainty": 1.7721,
+    "confidence": 0.3066,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_02",
+      "agent_06"
+    ],
+    "source_sensor_types": [
+      "thermal",
+      "radar"
+    ],
+    "source_observation_ids": [
+      "obs_6d006768d7",
+      "obs_dc4b9e73d8"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.9306,
+    "nis_statistic": 1.1774,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 4,
+    "x": 69.2013,
+    "y": 44.9776,
+    "covariance": [
+      [
+        0.552245,
+        -0.064215
+      ],
+      [
+        -0.064215,
+        0.467355
+      ]
+    ],
+    "uncertainty": 1.0098,
+    "confidence": 0.5693,
+    "observation_count": 3,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_03",
+      "agent_06",
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "radar",
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_5266b3aaaa",
+      "obs_83c78718dd",
+      "obs_20a1352731"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 2.1036,
+    "nis_statistic": 5.2432,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_02",
+    "timestamp": 4,
+    "x": 76.3129,
+    "y": 63.7912,
+    "covariance": [
+      [
+        0.805493,
+        0.105276
+      ],
+      [
+        0.105276,
+        0.826612
+      ]
+    ],
+    "uncertainty": 1.2775,
+    "confidence": 0.4519,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_06",
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_1dd24750ab",
+      "obs_ce029cf046"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.7047,
+    "nis_statistic": 3.2983,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 4,
+    "x": 52.9011,
+    "y": 43.0697,
+    "covariance": [
+      [
+        1.410113,
+        0.215636
+      ],
+      [
+        0.215636,
+        1.256195
+      ]
+    ],
+    "uncertainty": 1.6329,
+    "confidence": 0.3471,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_03",
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_25a610768d",
+      "obs_671dcc6181"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.1434,
+    "nis_statistic": 1.839,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 5,
+    "x": 68.2893,
+    "y": 46.6056,
+    "covariance": [
+      [
+        0.57682,
+        -0.058844
+      ],
+      [
+        -0.058844,
+        0.473234
+      ]
+    ],
+    "uncertainty": 1.0247,
+    "confidence": 0.5463,
+    "observation_count": 3,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_03",
+      "agent_06",
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "radar",
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_2a8905369f",
+      "obs_10b161daf8",
+      "obs_f50c7f0c61"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 2.7898,
+    "nis_statistic": 9.8647,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_02",
+    "timestamp": 5,
+    "x": 76.6022,
+    "y": 62.6485,
+    "covariance": [
+      [
+        0.710691,
+        0.028105
+      ],
+      [
+        0.028105,
+        0.73867
+      ]
+    ],
+    "uncertainty": 1.2039,
+    "confidence": 0.5005,
+    "observation_count": 3,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_06",
+      "agent_07",
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "optical",
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_1913dd53eb",
+      "obs_99717a6252",
+      "obs_f654b99d26"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.4821,
+    "nis_statistic": 3.6283,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_03",
+    "timestamp": 5,
+    "x": 78.6206,
+    "y": 68.2899,
+    "covariance": [
+      [
+        1.263557,
+        0.250013
+      ],
+      [
+        0.250013,
+        1.18563
+      ]
+    ],
+    "uncertainty": 1.565,
+    "confidence": 0.4502,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_df12c97b44"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 5,
+    "x": 51.0654,
+    "y": 42.5753,
+    "covariance": [
+      [
+        1.086878,
+        0.209728
+      ],
+      [
+        0.209728,
+        1.113155
+      ]
+    ],
+    "uncertainty": 1.4833,
+    "confidence": 0.4199,
+    "observation_count": 3,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_02",
+      "agent_03",
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "thermal",
+      "radar",
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_cf91548f99",
+      "obs_08ad9157b3",
+      "obs_a7eac7f534"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.5344,
+    "nis_statistic": 3.8658,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 6,
+    "x": 67.6155,
+    "y": 47.4075,
+    "covariance": [
+      [
+        0.903173,
+        -0.097247
+      ],
+      [
+        -0.097247,
+        0.648334
+      ]
+    ],
+    "uncertainty": 1.2456,
+    "confidence": 0.4786,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_ec8cfddc5a"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_02",
+    "timestamp": 6,
+    "x": 77.1591,
+    "y": 64.4591,
+    "covariance": [
+      [
+        0.942918,
+        0.066398
+      ],
+      [
+        0.066398,
+        0.854424
+      ]
+    ],
+    "uncertainty": 1.3406,
+    "confidence": 0.4545,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_07",
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "optical",
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_683ff49d1a",
+      "obs_a507957114"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 2.709,
+    "nis_statistic": 8.6604,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_03",
+    "timestamp": 6,
+    "x": 79.7137,
+    "y": 67.5188,
+    "covariance": [
+      [
+        4.810555,
+        -2.218578
+      ],
+      [
+        -2.218578,
+        7.567387
+      ]
+    ],
+    "uncertainty": 3.5182,
+    "confidence": 0.2471,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_a8f376504e"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 6,
+    "x": 52.0513,
+    "y": 43.523,
+    "covariance": [
+      [
+        1.820994,
+        -0.25202
+      ],
+      [
+        -0.25202,
+        1.262671
+      ]
+    ],
+    "uncertainty": 1.756,
+    "confidence": 0.3072,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_03",
+      "agent_06"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "radar"
+    ],
+    "source_observation_ids": [
+      "obs_93c7d3875a",
+      "obs_0b85136b84"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.1058,
+    "nis_statistic": 1.8918,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 7,
+    "x": 67.7823,
+    "y": 45.6711,
+    "covariance": [
+      [
+        0.72788,
+        -0.053166
+      ],
+      [
+        -0.053166,
+        0.478462
+      ]
+    ],
+    "uncertainty": 1.0983,
+    "confidence": 0.518,
+    "observation_count": 3,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_03",
+      "agent_07",
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "optical",
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_951909c168",
+      "obs_0647311d90",
+      "obs_84005d51ed"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.7373,
+    "nis_statistic": 5.9437,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_02",
+    "timestamp": 7,
+    "x": 79.4451,
+    "y": 65.0057,
+    "covariance": [
+      [
+        5.315247,
+        -2.336861
+      ],
+      [
+        -2.336861,
+        5.824815
+      ]
+    ],
+    "uncertainty": 3.3377,
+    "confidence": 0.234,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_f330a51b34"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 7,
+    "x": 54.1832,
+    "y": 44.1468,
+    "covariance": [
+      [
+        1.394201,
+        -0.036373
+      ],
+      [
+        -0.036373,
+        1.115822
+      ]
+    ],
+    "uncertainty": 1.5843,
+    "confidence": 0.3396,
+    "observation_count": 3,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_02",
+      "agent_03",
+      "agent_06"
+    ],
+    "source_sensor_types": [
+      "thermal",
+      "radar",
+      "radar"
+    ],
+    "source_observation_ids": [
+      "obs_aaab4439bd",
+      "obs_e89a42a223",
+      "obs_ef7ce4c5ac"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.7383,
+    "nis_statistic": 4.5308,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 8,
+    "x": 66.1037,
+    "y": 46.6104,
+    "covariance": [
+      [
+        8.945802,
+        0.86743
+      ],
+      [
+        0.86743,
+        3.837461
+      ]
+    ],
+    "uncertainty": 3.5754,
+    "confidence": 0.229,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_0f5d23201b"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_02",
+    "timestamp": 8,
+    "x": 82.6374,
+    "y": 63.3413,
+    "covariance": [
+      [
+        1.462217,
+        0.235469
+      ],
+      [
+        0.235469,
+        1.184289
+      ]
+    ],
+    "uncertainty": 1.6268,
+    "confidence": 0.4244,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_3680d6525f"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_03",
+    "timestamp": 8,
+    "x": 78.6081,
+    "y": 71.3113,
+    "covariance": [
+      [
+        5.251802,
+        -2.444603
+      ],
+      [
+        -2.444603,
+        7.460667
+      ]
+    ],
+    "uncertainty": 3.5655,
+    "confidence": 0.2466,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_aa65683d74"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 9,
+    "x": 68.5954,
+    "y": 46.0276,
+    "covariance": [
+      [
+        0.61528,
+        -0.02687
+      ],
+      [
+        -0.02687,
+        0.465005
+      ]
+    ],
+    "uncertainty": 1.0394,
+    "confidence": 0.5802,
+    "observation_count": 4,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_03",
+      "agent_06",
+      "agent_07",
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "radar",
+      "optical",
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_1988f68d23",
+      "obs_91c58195cb",
+      "obs_9316bfa3d5",
+      "obs_17cf1a032a"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.8205,
+    "nis_statistic": 7.7512,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_03",
+    "timestamp": 9,
+    "x": 80.5234,
+    "y": 68.9654,
+    "covariance": [
+      [
+        5.430935,
+        -2.520596
+      ],
+      [
+        -2.520596,
+        7.353006
+      ]
+    ],
+    "uncertainty": 3.5755,
+    "confidence": 0.2289,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_e7db20696f"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 9,
+    "x": 53.3028,
+    "y": 42.9798,
+    "covariance": [
+      [
+        0.813945,
+        -0.022982
+      ],
+      [
+        -0.022982,
+        0.90258
+      ]
+    ],
+    "uncertainty": 1.3102,
+    "confidence": 0.443,
+    "observation_count": 3,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_02",
+      "agent_06",
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "thermal",
+      "radar",
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_e65dacb72a",
+      "obs_b92359179e",
+      "obs_082c772bcb"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.2375,
+    "nis_statistic": 3.8564,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 10,
+    "x": 69.1514,
+    "y": 45.7125,
+    "covariance": [
+      [
+        0.91182,
+        0.004556
+      ],
+      [
+        0.004556,
+        0.587289
+      ]
+    ],
+    "uncertainty": 1.2244,
+    "confidence": 0.5042,
+    "observation_count": 3,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_02",
+      "agent_07",
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal",
+      "optical",
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_a6ef344fca",
+      "obs_f4f4a5bdf0",
+      "obs_4eb639022c"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.9915,
+    "nis_statistic": 2.3287,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_03",
+    "timestamp": 10,
+    "x": 79.972,
+    "y": 68.6657,
+    "covariance": [
+      [
+        5.664618,
+        -2.608248
+      ],
+      [
+        -2.608248,
+        7.26352
+      ]
+    ],
+    "uncertainty": 3.5956,
+    "confidence": 0.2249,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_6cab106b90"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 10,
+    "x": 56.6031,
+    "y": 43.1701,
+    "covariance": [
+      [
+        1.072284,
+        -0.156598
+      ],
+      [
+        -0.156598,
+        1.225728
+      ]
+    ],
+    "uncertainty": 1.5159,
+    "confidence": 0.3378,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_03",
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_c7ee904e83",
+      "obs_10a2a3a8a7"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.4536,
+    "nis_statistic": 0.2891,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 11,
+    "x": 69.2159,
+    "y": 46.7295,
+    "covariance": [
+      [
+        0.782517,
+        0.010379
+      ],
+      [
+        0.010379,
+        0.557478
+      ]
+    ],
+    "uncertainty": 1.1576,
+    "confidence": 0.5271,
+    "observation_count": 4,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_02",
+      "agent_06",
+      "agent_07",
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal",
+      "radar",
+      "optical",
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_011b2dd346",
+      "obs_f60dc93937",
+      "obs_0c622df125",
+      "obs_fce1a43632"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.955,
+    "nis_statistic": 6.1626,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_02",
+    "timestamp": 11,
+    "x": 82.032,
+    "y": 63.3173,
+    "covariance": [
+      [
+        5.978963,
+        -2.143382
+      ],
+      [
+        -2.143382,
+        4.65323
+      ]
+    ],
+    "uncertainty": 3.2607,
+    "confidence": 0.2541,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_62b5b27623"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_03",
+    "timestamp": 11,
+    "x": 78.9749,
+    "y": 69.1819,
+    "covariance": [
+      [
+        5.979358,
+        -2.718045
+      ],
+      [
+        -2.718045,
+        7.247215
+      ]
+    ],
+    "uncertainty": 3.6368,
+    "confidence": 0.2401,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_4e2d66ddcc"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 11,
+    "x": 54.8265,
+    "y": 42.7155,
+    "covariance": [
+      [
+        1.775125,
+        -0.351759
+      ],
+      [
+        -0.351759,
+        1.668542
+      ]
+    ],
+    "uncertainty": 1.8557,
+    "confidence": 0.3291,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_ec55aca028"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 12,
+    "x": 67.709,
+    "y": 46.2665,
+    "covariance": [
+      [
+        1.474633,
+        -0.115268
+      ],
+      [
+        -0.115268,
+        1.286935
+      ]
+    ],
+    "uncertainty": 1.6618,
+    "confidence": 0.3639,
+    "observation_count": 3,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_03",
+      "agent_06",
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "radar",
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_dcfaf6082d",
+      "obs_068b15c296",
+      "obs_fd849be076"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.4716,
+    "nis_statistic": 4.2424,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_02",
+    "timestamp": 12,
+    "x": 81.9109,
+    "y": 61.4027,
+    "covariance": [
+      [
+        6.184877,
+        -2.034023
+      ],
+      [
+        -2.034023,
+        4.370085
+      ]
+    ],
+    "uncertainty": 3.2488,
+    "confidence": 0.2579,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_965c727a0c"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_03",
+    "timestamp": 12,
+    "x": 78.1832,
+    "y": 77.4861,
+    "covariance": [
+      [
+        6.278543,
+        -2.80498
+      ],
+      [
+        -2.80498,
+        7.187778
+      ]
+    ],
+    "uncertainty": 3.6696,
+    "confidence": 0.2313,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_4e4ace5648"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 12,
+    "x": 57.0353,
+    "y": 44.6736,
+    "covariance": [
+      [
+        1.336543,
+        0.122102
+      ],
+      [
+        0.122102,
+        1.348953
+      ]
+    ],
+    "uncertainty": 1.6387,
+    "confidence": 0.3471,
+    "observation_count": 3,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_02",
+      "agent_03",
+      "agent_06"
+    ],
+    "source_sensor_types": [
+      "thermal",
+      "radar",
+      "radar"
+    ],
+    "source_observation_ids": [
+      "obs_1c0d2b8c0b",
+      "obs_532482264b",
+      "obs_fa3b9012f8"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 2.0845,
+    "nis_statistic": 5.4639,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 13,
+    "x": 64.9957,
+    "y": 49.9241,
+    "covariance": [
+      [
+        11.75863,
+        3.892425
+      ],
+      [
+        3.892425,
+        8.364575
+      ]
+    ],
+    "uncertainty": 4.4859,
+    "confidence": 0.1381,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_02"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_876dd4934b"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_03",
+    "timestamp": 13,
+    "x": 73.6419,
+    "y": 74.4938,
+    "covariance": [
+      [
+        6.564862,
+        -2.870939
+      ],
+      [
+        -2.870939,
+        7.099414
+      ]
+    ],
+    "uncertainty": 3.6965,
+    "confidence": 0.2294,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_f917cdf9c5"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 13,
+    "x": 58.3814,
+    "y": 44.4154,
+    "covariance": [
+      [
+        1.313132,
+        0.133557
+      ],
+      [
+        0.133557,
+        1.383669
+      ]
+    ],
+    "uncertainty": 1.6422,
+    "confidence": 0.3194,
+    "observation_count": 3,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_02",
+      "agent_03",
+      "agent_06"
+    ],
+    "source_sensor_types": [
+      "thermal",
+      "radar",
+      "radar"
+    ],
+    "source_observation_ids": [
+      "obs_b11634a146",
+      "obs_7ad0ca6ea4",
+      "obs_783f63cfa3"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.8102,
+    "nis_statistic": 6.1531,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 14,
+    "x": 68.9272,
+    "y": 46.2532,
+    "covariance": [
+      [
+        4.469093,
+        -0.262118
+      ],
+      [
+        -0.262118,
+        6.942725
+      ]
+    ],
+    "uncertainty": 3.3781,
+    "confidence": 0.1958,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_06"
+    ],
+    "source_sensor_types": [
+      "radar"
+    ],
+    "source_observation_ids": [
+      "obs_f7a0f8022d"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_02",
+    "timestamp": 14,
+    "x": 85.8901,
+    "y": 60.3425,
+    "covariance": [
+      [
+        6.574054,
+        -1.677913
+      ],
+      [
+        -1.677913,
+        3.7772
+      ]
+    ],
+    "uncertainty": 3.2173,
+    "confidence": 0.274,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_e77d937b7d"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_03",
+    "timestamp": 14,
+    "x": 80.0656,
+    "y": 72.3332,
+    "covariance": [
+      [
+        6.856166,
+        -2.923553
+      ],
+      [
+        -2.923553,
+        7.002984
+      ]
+    ],
+    "uncertainty": 3.7228,
+    "confidence": 0.233,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_3c7415acc8"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 14,
+    "x": 60.3677,
+    "y": 45.4022,
+    "covariance": [
+      [
+        9.423272,
+        -0.970569
+      ],
+      [
+        -0.970569,
+        6.712562
+      ]
+    ],
+    "uncertainty": 4.0169,
+    "confidence": 0.1746,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_5c27940b1f"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 15,
+    "x": 66.6286,
+    "y": 45.6415,
+    "covariance": [
+      [
+        1.353373,
+        0.057468
+      ],
+      [
+        0.057468,
+        1.142775
+      ]
+    ],
+    "uncertainty": 1.5799,
+    "confidence": 0.4303,
+    "observation_count": 4,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_02",
+      "agent_03",
+      "agent_06",
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal",
+      "radar",
+      "radar",
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_4f6da9dd71",
+      "obs_f739bf68b3",
+      "obs_5978fa7629",
+      "obs_ec71391079"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 2.5131,
+    "nis_statistic": 10.8388,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_02",
+    "timestamp": 15,
+    "x": 81.3861,
+    "y": 58.9481,
+    "covariance": [
+      [
+        6.673589,
+        -1.620825
+      ],
+      [
+        -1.620825,
+        3.719127
+      ]
+    ],
+    "uncertainty": 3.2238,
+    "confidence": 0.2367,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_18bce9ccb3"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 15,
+    "x": 61.7305,
+    "y": 43.8424,
+    "covariance": [
+      [
+        2.737037,
+        -0.094051
+      ],
+      [
+        -0.094051,
+        2.584879
+      ]
+    ],
+    "uncertainty": 2.3069,
+    "confidence": 0.25,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_06",
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_027d09f05e",
+      "obs_22b4143169"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.2782,
+    "nis_statistic": 0.1231,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 16,
+    "x": 69.6037,
+    "y": 46.8155,
+    "covariance": [
+      [
+        1.84876,
+        -0.18003
+      ],
+      [
+        -0.18003,
+        1.9816
+      ]
+    ],
+    "uncertainty": 1.9571,
+    "confidence": 0.3086,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_03",
+      "agent_06"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "radar"
+    ],
+    "source_observation_ids": [
+      "obs_44eb6bc5eb",
+      "obs_8e59f49c5c"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.2391,
+    "nis_statistic": 0.0816,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_02",
+    "timestamp": 16,
+    "x": 81.1286,
+    "y": 60.1472,
+    "covariance": [
+      [
+        6.251033,
+        -1.676836
+      ],
+      [
+        -1.676836,
+        3.713679
+      ]
+    ],
+    "uncertainty": 3.1567,
+    "confidence": 0.2671,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_dc4bd42eb3"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_03",
+    "timestamp": 16,
+    "x": 80.4685,
+    "y": 74.4299,
+    "covariance": [
+      [
+        6.911309,
+        -3.0206
+      ],
+      [
+        -3.0206,
+        7.462934
+      ]
+    ],
+    "uncertainty": 3.7913,
+    "confidence": 0.2039,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_e583b1d50b"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 16,
+    "x": 61.1632,
+    "y": 40.9321,
+    "covariance": [
+      [
+        1.228435,
+        0.166801
+      ],
+      [
+        0.166801,
+        1.415819
+      ]
+    ],
+    "uncertainty": 1.6261,
+    "confidence": 0.3464,
+    "observation_count": 3,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_02",
+      "agent_03",
+      "agent_06"
+    ],
+    "source_sensor_types": [
+      "thermal",
+      "radar",
+      "radar"
+    ],
+    "source_observation_ids": [
+      "obs_70aad514ff",
+      "obs_d8777cf5ae",
+      "obs_fad110d64a"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.2898,
+    "nis_statistic": 3.1607,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 17,
+    "x": 70.158,
+    "y": 44.815,
+    "covariance": [
+      [
+        2.975305,
+        0.364933
+      ],
+      [
+        0.364933,
+        3.124927
+      ]
+    ],
+    "uncertainty": 2.4699,
+    "confidence": 0.2289,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_02",
+      "agent_06"
+    ],
+    "source_sensor_types": [
+      "thermal",
+      "radar"
+    ],
+    "source_observation_ids": [
+      "obs_4912727973",
+      "obs_d9ff8de936"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.6143,
+    "nis_statistic": 5.0775,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_02",
+    "timestamp": 17,
+    "x": 82.0892,
+    "y": 62.7171,
+    "covariance": [
+      [
+        5.854805,
+        -1.830103
+      ],
+      [
+        -1.830103,
+        3.936758
+      ]
+    ],
+    "uncertainty": 3.1291,
+    "confidence": 0.2483,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_96725ee15e"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_03",
+    "timestamp": 17,
+    "x": 78.2814,
+    "y": 75.798,
+    "covariance": [
+      [
+        6.857744,
+        -3.076516
+      ],
+      [
+        -3.076516,
+        7.949777
+      ]
+    ],
+    "uncertainty": 3.8481,
+    "confidence": 0.2131,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_172e7b8fde"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 17,
+    "x": 62.9867,
+    "y": 43.6525,
+    "covariance": [
+      [
+        1.665241,
+        0.035335
+      ],
+      [
+        0.035335,
+        1.727327
+      ]
+    ],
+    "uncertainty": 1.8419,
+    "confidence": 0.3072,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_03",
+      "agent_07"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "optical"
+    ],
+    "source_observation_ids": [
+      "obs_c2f4c18c8c",
+      "obs_8585caf7ed"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.7457,
+    "nis_statistic": 3.9064,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 18,
+    "x": 65.0063,
+    "y": 44.2171,
+    "covariance": [
+      [
+        9.608933,
+        1.442695
+      ],
+      [
+        1.442695,
+        4.43282
+      ]
+    ],
+    "uncertainty": 3.7472,
+    "confidence": 0.2124,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_810075416f"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_02",
+    "timestamp": 18,
+    "x": 84.275,
+    "y": 63.373,
+    "covariance": [
+      [
+        5.370242,
+        -1.882855
+      ],
+      [
+        -1.882855,
+        4.06976
+      ]
+    ],
+    "uncertainty": 3.0725,
+    "confidence": 0.2658,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_bda2d62d29"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_03",
+    "timestamp": 18,
+    "x": 80.9399,
+    "y": 77.3064,
+    "covariance": [
+      [
+        6.647143,
+        -3.038641
+      ],
+      [
+        -3.038641,
+        8.238623
+      ]
+    ],
+    "uncertainty": 3.8582,
+    "confidence": 0.1972,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_d5a2ff7bfd"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 18,
+    "x": 62.3045,
+    "y": 45.0813,
+    "covariance": [
+      [
+        1.842287,
+        0.103231
+      ],
+      [
+        0.103231,
+        2.168054
+      ]
+    ],
+    "uncertainty": 2.0026,
+    "confidence": 0.3182,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_03"
+    ],
+    "source_sensor_types": [
+      "radar"
+    ],
+    "source_observation_ids": [
+      "obs_1cd7d70aad"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 19,
+    "x": 68.0348,
+    "y": 44.9613,
+    "covariance": [
+      [
+        1.187728,
+        0.065112
+      ],
+      [
+        0.065112,
+        0.986609
+      ]
+    ],
+    "uncertainty": 1.4746,
+    "confidence": 0.4127,
+    "observation_count": 4,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_02",
+      "agent_03",
+      "agent_06",
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal",
+      "radar",
+      "radar",
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_65ab5dbd5e",
+      "obs_d8825fa81a",
+      "obs_d8e130c5b3",
+      "obs_a02bcacab0"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 2.4754,
+    "nis_statistic": 11.1606,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_02",
+    "timestamp": 19,
+    "x": 87.6426,
+    "y": 58.3683,
+    "covariance": [
+      [
+        4.893706,
+        -1.895858
+      ],
+      [
+        -1.895858,
+        4.228163
+      ]
+    ],
+    "uncertainty": 3.0202,
+    "confidence": 0.2649,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_a0a41bf3a5"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_03",
+    "timestamp": 19,
+    "x": 76.0882,
+    "y": 75.0797,
+    "covariance": [
+      [
+        6.45938,
+        -2.988263
+      ],
+      [
+        -2.988263,
+        8.520751
+      ]
+    ],
+    "uncertainty": 3.8704,
+    "confidence": 0.2111,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_4c9b8b6333"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 19,
+    "x": 62.5927,
+    "y": 42.4556,
+    "covariance": [
+      [
+        1.501487,
+        0.181547
+      ],
+      [
+        0.181547,
+        1.451999
+      ]
+    ],
+    "uncertainty": 1.7186,
+    "confidence": 0.3517,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_02",
+      "agent_03"
+    ],
+    "source_sensor_types": [
+      "thermal",
+      "radar"
+    ],
+    "source_observation_ids": [
+      "obs_9574002032",
+      "obs_699beb10f4"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.8735,
+    "nis_statistic": 4.2541,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_01",
+    "timestamp": 20,
+    "x": 69.7172,
+    "y": 45.3498,
+    "covariance": [
+      [
+        2.787474,
+        0.144204
+      ],
+      [
+        0.144204,
+        2.329931
+      ]
+    ],
+    "uncertainty": 2.2622,
+    "confidence": 0.2706,
+    "observation_count": 2,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_06",
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_d8bc561dc8",
+      "obs_125191aee6"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.8808,
+    "nis_statistic": 1.4937,
+    "weights_used": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_03",
+    "timestamp": 20,
+    "x": 79.1108,
+    "y": 77.1845,
+    "covariance": [
+      [
+        6.329879,
+        -2.944984
+      ],
+      [
+        -2.944984,
+        8.85445
+      ]
+    ],
+    "uncertainty": 3.8967,
+    "confidence": 0.2206,
+    "observation_count": 1,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_00f7d33aab"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 0.0,
+    "nis_statistic": 0.0,
+    "weights_used": [
+      1.0
+    ]
+  },
+  {
+    "target_id": "target_04",
+    "timestamp": 20,
+    "x": 64.2303,
+    "y": 43.1795,
+    "covariance": [
+      [
+        0.840571,
+        0.027323
+      ],
+      [
+        0.027323,
+        0.748775
+      ]
+    ],
+    "uncertainty": 1.2607,
+    "confidence": 0.4494,
+    "observation_count": 4,
+    "rejected_count": 0,
+    "source_agent_ids": [
+      "agent_03",
+      "agent_06",
+      "agent_07",
+      "agent_08"
+    ],
+    "source_sensor_types": [
+      "radar",
+      "radar",
+      "optical",
+      "thermal"
+    ],
+    "source_observation_ids": [
+      "obs_7166e46742",
+      "obs_c1648e7063",
+      "obs_52272b57db",
+      "obs_1eb21e24ab"
+    ],
+    "method": "inverse_covariance_torch",
+    "is_conflicting": false,
+    "max_mahalanobis_distance": 1.364,
+    "nis_statistic": 3.7539,
+    "weights_used": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  }
+]

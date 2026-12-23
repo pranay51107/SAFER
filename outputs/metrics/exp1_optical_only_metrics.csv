@@ -1,0 +1,5 @@
+group,true_positive_count,false_positive_count,mae_x,mae_y,mae_combined,rmse,mean_euclidean_error,median_euclidean_error,mean_predicted_uncertainty,error_to_uncertainty_ratio,uncertainty_error_correlation,mean_mahalanobis_error,mean_nees_2d,mean_confidence,confidence_error_correlation,confidence_brier_score,total_valid_observations,in_range_opportunities,detections,missed_detections,occluded_misses,detection_rate,missed_detection_rate,false_positive_rate_per_scan,false_positive_fraction,total_scans
+overall,1235,77.0,0.8125,0.7923,0.8024,1.5131,1.2553,1.0866,1.4248,0.881,0.5582,1.2527,2.003,0.5111,-0.4901,0.2249,1312.0,2073.0,1235.0,838.0,265.0,0.5958,0.4042,0.0385,0.0587,2000.0
+sensor:optical,1235,77.0,0.8125,0.7923,0.8024,1.5131,1.2553,1.0866,1.4248,0.881,0.5582,1.2527,2.003,0.5111,-0.4901,0.2249,,2073.0,1235.0,838.0,265.0,0.5958,0.4042,0.0385,0.0587,2000.0
+fusion:inverse_covariance,0,,,,,,,,,,,,,,,,,,,,,,,,,
+fusion:arithmetic_mean,773,,,,,1.3136,1.0725,,1.2294,,,1.2443,1.9961,0.5126,,,,,,,,,,,,

@@ -1,0 +1,7 @@
+group,true_positive_count,false_positive_count,mae_x,mae_y,mae_combined,rmse,mean_euclidean_error,median_euclidean_error,mean_predicted_uncertainty,error_to_uncertainty_ratio,uncertainty_error_correlation,mean_mahalanobis_error,mean_nees_2d,mean_confidence,confidence_error_correlation,confidence_brier_score,total_valid_observations,in_range_opportunities,detections,missed_detections,occluded_misses,detection_rate,missed_detection_rate,false_positive_rate_per_scan,false_positive_fraction,total_scans
+overall,130,17.0,1.7503,1.606,1.6782,3.0268,2.6191,2.4191,2.94,0.8909,0.4914,1.2873,2.0817,0.3079,-0.4585,0.2079,147.0,233.0,130.0,103.0,50.0,0.5579,0.4421,0.085,0.1156,200.0
+sensor:optical,29,2.0,1.1226,0.9826,1.0526,1.911,1.64,1.6064,1.833,0.8947,0.5636,1.3125,2.2185,0.4455,-0.5359,0.2248,,51.0,29.0,22.0,15.0,0.5686,0.4314,0.025,0.0645,80.0
+sensor:radar,48,10.0,1.5231,1.7955,1.6593,3.0832,2.6412,2.3402,2.7885,0.9472,0.4221,1.3326,2.2988,0.2781,-0.2986,0.2386,,90.0,48.0,42.0,20.0,0.5333,0.4667,0.1667,0.1724,60.0
+sensor:thermal,53,5.0,2.2996,1.7755,2.0376,3.4443,3.1349,2.747,3.683,0.8512,0.2477,1.2324,1.8102,0.2596,-0.3062,0.1709,,92.0,53.0,39.0,15.0,0.5761,0.4239,0.0833,0.0862,60.0
+fusion:inverse_covariance,70,,,,,2.2266,1.8621,,2.3083,,,1.193,1.8082,0.3398,,,,,,,,,,,,
+fusion:arithmetic_mean,70,,,,,2.3291,2.0188,,2.4978,,,1.2018,1.8069,0.3085,,,,,,,,,,,,

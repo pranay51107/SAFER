@@ -1,0 +1,2039 @@
+[
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 0,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 74.3847,
+        "y": 63.421,
+        "vx": 0.5994,
+        "vy": -0.0925,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 78.147,
+        "y": 64.303,
+        "vx": -0.5967,
+        "vy": 0.1923,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 46.8007,
+        "y": 43.038,
+        "vx": 0.8127,
+        "vy": 0.3446,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 82.0075,
+        "y": 76.7322,
+        "vx": 0.3467,
+        "vy": 0.9561,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 48.1733,
+        "y": 31.3683,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.0652,
+        "vy": 0.4462
+      }
+    ],
+    "conditions": {
+      "timestamp": 0,
+      "visibility_degradation": 0.28,
+      "thermal_interference": 0.3648,
+      "em_clutter": 0.2371
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 1,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 74.9904,
+        "y": 63.3913,
+        "vx": 0.6058,
+        "vy": -0.0298,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 78.4356,
+        "y": 64.9319,
+        "vx": 0.2886,
+        "vy": 0.6289,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 47.6834,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 82.2805,
+        "y": 77.7119,
+        "vx": 0.273,
+        "vy": 0.9797,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 48.2622,
+        "y": 31.8104,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.0888,
+        "vy": 0.4421
+      }
+    ],
+    "conditions": {
+      "timestamp": 1,
+      "visibility_degradation": 0.2912,
+      "thermal_interference": 0.3682,
+      "em_clutter": 0.2319
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 2,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 75.5969,
+        "y": 63.3812,
+        "vx": 0.6064,
+        "vy": -0.0101,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 78.6863,
+        "y": 65.5768,
+        "vx": 0.2506,
+        "vy": 0.645,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 48.5662,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 82.5375,
+        "y": 78.696,
+        "vx": 0.257,
+        "vy": 0.984,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 48.3433,
+        "y": 32.254,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.0811,
+        "vy": 0.4436
+      }
+    ],
+    "conditions": {
+      "timestamp": 2,
+      "visibility_degradation": 0.3023,
+      "thermal_interference": 0.3712,
+      "em_clutter": 0.2262
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 3,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 76.2,
+        "y": 63.445,
+        "vx": 0.6031,
+        "vy": 0.0638,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 78.898,
+        "y": 66.2356,
+        "vx": 0.2117,
+        "vy": 0.6588,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 49.4489,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 82.7636,
+        "y": 79.6875,
+        "vx": 0.2261,
+        "vy": 0.9916,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 48.4002,
+        "y": 32.7013,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.0569,
+        "vy": 0.4473
+      }
+    ],
+    "conditions": {
+      "timestamp": 3,
+      "visibility_degradation": 0.3133,
+      "thermal_interference": 0.3738,
+      "em_clutter": 0.2201
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 4,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 76.8025,
+        "y": 63.5145,
+        "vx": 0.6025,
+        "vy": 0.0695,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 79.07,
+        "y": 66.9058,
+        "vx": 0.172,
+        "vy": 0.6702,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 50.3317,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 82.9494,
+        "y": 80.6875,
+        "vx": 0.1858,
+        "vy": 0.9999,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 48.4344,
+        "y": 33.151,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.0342,
+        "vy": 0.4496
+      }
+    ],
+    "conditions": {
+      "timestamp": 4,
+      "visibility_degradation": 0.3241,
+      "thermal_interference": 0.3759,
+      "em_clutter": 0.2137
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 5,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 77.4066,
+        "y": 63.4605,
+        "vx": 0.6041,
+        "vy": -0.054,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 79.2018,
+        "y": 67.5851,
+        "vx": 0.1318,
+        "vy": 0.6793,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 51.2144,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 83.1797,
+        "y": 81.6781,
+        "vx": 0.2303,
+        "vy": 0.9906,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 48.4856,
+        "y": 33.599,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.0511,
+        "vy": 0.448
+      }
+    ],
+    "conditions": {
+      "timestamp": 5,
+      "visibility_degradation": 0.3347,
+      "thermal_interference": 0.3776,
+      "em_clutter": 0.2069
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 6,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 78.0035,
+        "y": 63.3527,
+        "vx": 0.5969,
+        "vy": -0.1077,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 79.2928,
+        "y": 68.2711,
+        "vx": 0.091,
+        "vy": 0.6859,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 52.0972,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 83.448,
+        "y": 82.6591,
+        "vx": 0.2683,
+        "vy": 0.981,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 48.4829,
+        "y": 34.0499,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": -0.0027,
+        "vy": 0.4509
+      }
+    ],
+    "conditions": {
+      "timestamp": 6,
+      "visibility_degradation": 0.3451,
+      "thermal_interference": 0.3789,
+      "em_clutter": 0.1999
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 7,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 78.5829,
+        "y": 63.1736,
+        "vx": 0.5795,
+        "vy": -0.1791,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 79.3427,
+        "y": 68.9612,
+        "vx": 0.0499,
+        "vy": 0.6902,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 52.9799,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 83.5812,
+        "y": 83.6673,
+        "vx": 0.1333,
+        "vy": 1.0083,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 48.5408,
+        "y": 34.4971,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.0579,
+        "vy": 0.4472
+      }
+    ],
+    "conditions": {
+      "timestamp": 7,
+      "visibility_degradation": 0.3551,
+      "thermal_interference": 0.3796,
+      "em_clutter": 0.1927
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 8,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 79.1533,
+        "y": 62.9675,
+        "vx": 0.5704,
+        "vy": -0.2061,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 79.3513,
+        "y": 69.6531,
+        "vx": 0.0087,
+        "vy": 0.6919,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 53.8627,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 83.6915,
+        "y": 84.6784,
+        "vx": 0.1102,
+        "vy": 1.011,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 48.5776,
+        "y": 34.9466,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.0368,
+        "vy": 0.4494
+      }
+    ],
+    "conditions": {
+      "timestamp": 8,
+      "visibility_degradation": 0.3648,
+      "thermal_interference": 0.38,
+      "em_clutter": 0.1853
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 9,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 79.7414,
+        "y": 62.8192,
+        "vx": 0.5881,
+        "vy": -0.1484,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 79.3187,
+        "y": 70.3443,
+        "vx": -0.0326,
+        "vy": 0.6912,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 54.7454,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 83.689,
+        "y": 85.6954,
+        "vx": -0.0025,
+        "vy": 1.017,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 48.627,
+        "y": 35.3948,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.0494,
+        "vy": 0.4482
+      }
+    ],
+    "conditions": {
+      "timestamp": 9,
+      "visibility_degradation": 0.374,
+      "thermal_interference": 0.3799,
+      "em_clutter": 0.1779
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 10,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 80.3187,
+        "y": 62.6331,
+        "vx": 0.5773,
+        "vy": -0.1861,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 79.2449,
+        "y": 71.0323,
+        "vx": -0.0738,
+        "vy": 0.688,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 55.6282,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 83.5646,
+        "y": 86.7048,
+        "vx": -0.1243,
+        "vy": 1.0094,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 48.6832,
+        "y": 35.8422,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.0562,
+        "vy": 0.4474
+      }
+    ],
+    "conditions": {
+      "timestamp": 10,
+      "visibility_degradation": 0.3828,
+      "thermal_interference": 0.3793,
+      "em_clutter": 0.1703
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 11,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 80.8537,
+        "y": 62.3474,
+        "vx": 0.535,
+        "vy": -0.2857,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 79.1303,
+        "y": 71.7147,
+        "vx": -0.1147,
+        "vy": 0.6824,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 56.5109,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 83.6013,
+        "y": 87.7212,
+        "vx": 0.0367,
+        "vy": 1.0164,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 48.7721,
+        "y": 36.2843,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.0889,
+        "vy": 0.4421
+      }
+    ],
+    "conditions": {
+      "timestamp": 11,
+      "visibility_degradation": 0.3911,
+      "thermal_interference": 0.3783,
+      "em_clutter": 0.1628
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 12,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 81.4073,
+        "y": 62.0996,
+        "vx": 0.5536,
+        "vy": -0.2478,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 78.9751,
+        "y": 72.389,
+        "vx": -0.1552,
+        "vy": 0.6743,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 57.3937,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 83.6178,
+        "y": 88.7381,
+        "vx": 0.0164,
+        "vy": 1.0169,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 48.8365,
+        "y": 36.7307,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.0644,
+        "vy": 0.4463
+      }
+    ],
+    "conditions": {
+      "timestamp": 12,
+      "visibility_degradation": 0.3989,
+      "thermal_interference": 0.3768,
+      "em_clutter": 0.1553
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 13,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 81.9451,
+        "y": 61.8192,
+        "vx": 0.5378,
+        "vy": -0.2804,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 78.7799,
+        "y": 73.0529,
+        "vx": -0.1951,
+        "vy": 0.6639,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 58.2764,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 83.6116,
+        "y": 89.7551,
+        "vx": -0.0061,
+        "vy": 1.017,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 48.8785,
+        "y": 37.1796,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.042,
+        "vy": 0.449
+      }
+    ],
+    "conditions": {
+      "timestamp": 13,
+      "visibility_degradation": 0.4061,
+      "thermal_interference": 0.3749,
+      "em_clutter": 0.148
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 14,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 82.4702,
+        "y": 61.5157,
+        "vx": 0.5251,
+        "vy": -0.3034,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 78.5455,
+        "y": 73.7039,
+        "vx": -0.2344,
+        "vy": 0.651,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 59.1592,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 83.5405,
+        "y": 90.7696,
+        "vx": -0.0711,
+        "vy": 1.0145,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 48.9442,
+        "y": 37.6258,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.0657,
+        "vy": 0.4461
+      }
+    ],
+    "conditions": {
+      "timestamp": 14,
+      "visibility_degradation": 0.4126,
+      "thermal_interference": 0.3725,
+      "em_clutter": 0.1407
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 15,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 82.9792,
+        "y": 61.186,
+        "vx": 0.509,
+        "vy": -0.3297,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 78.2727,
+        "y": 74.3399,
+        "vx": -0.2728,
+        "vy": 0.6359,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 60.0419,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 83.5237,
+        "y": 91.7865,
+        "vx": -0.0168,
+        "vy": 1.0169,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 49.0522,
+        "y": 38.0636,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.108,
+        "vy": 0.4378
+      }
+    ],
+    "conditions": {
+      "timestamp": 15,
+      "visibility_degradation": 0.4186,
+      "thermal_interference": 0.3697,
+      "em_clutter": 0.1337
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 16,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 83.5096,
+        "y": 60.8917,
+        "vx": 0.5303,
+        "vy": -0.2943,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 77.9625,
+        "y": 74.9584,
+        "vx": -0.3102,
+        "vy": 0.6185,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 60.9247,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 83.5736,
+        "y": 92.8023,
+        "vx": 0.05,
+        "vy": 1.0158,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 49.1598,
+        "y": 38.5015,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.1076,
+        "vy": 0.4379
+      }
+    ],
+    "conditions": {
+      "timestamp": 16,
+      "visibility_degradation": 0.4238,
+      "thermal_interference": 0.3665,
+      "em_clutter": 0.1269
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 17,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 84.0585,
+        "y": 60.6338,
+        "vx": 0.5489,
+        "vy": -0.258,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 77.6159,
+        "y": 75.5573,
+        "vx": -0.3466,
+        "vy": 0.5989,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 61.8074,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 83.5601,
+        "y": 93.8192,
+        "vx": -0.0136,
+        "vy": 1.0169,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 49.2439,
+        "y": 38.9445,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.0841,
+        "vy": 0.443
+      }
+    ],
+    "conditions": {
+      "timestamp": 17,
+      "visibility_degradation": 0.4283,
+      "thermal_interference": 0.3628,
+      "em_clutter": 0.1205
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 18,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 84.6038,
+        "y": 60.3683,
+        "vx": 0.5453,
+        "vy": -0.2655,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 77.2342,
+        "y": 76.1344,
+        "vx": -0.3817,
+        "vy": 0.5772,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 62.6902,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 83.6067,
+        "y": 94.8352,
+        "vx": 0.0467,
+        "vy": 1.016,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 49.3308,
+        "y": 39.387,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.0869,
+        "vy": 0.4425
+      }
+    ],
+    "conditions": {
+      "timestamp": 18,
+      "visibility_degradation": 0.4322,
+      "thermal_interference": 0.3588,
+      "em_clutter": 0.1144
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 19,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 85.0718,
+        "y": 59.9825,
+        "vx": 0.468,
+        "vy": -0.3858,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 76.8188,
+        "y": 76.6878,
+        "vx": -0.4154,
+        "vy": 0.5534,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 63.5729,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 83.8569,
+        "y": 95.821,
+        "vx": 0.2501,
+        "vy": 0.9858,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 49.464,
+        "y": 39.8179,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.1332,
+        "vy": 0.4308
+      }
+    ],
+    "conditions": {
+      "timestamp": 19,
+      "visibility_degradation": 0.4352,
+      "thermal_interference": 0.3544,
+      "em_clutter": 0.1086
+    }
+  },
+  {
+    "simulation_id": "sim_torch_check",
+    "timestamp": 20,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 68.629,
+        "y": 45.8437,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 85.4816,
+        "y": 59.5354,
+        "vx": 0.4098,
+        "vy": -0.4471,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      },
+      {
+        "target_id": "target_03",
+        "x": 76.3711,
+        "y": 77.2154,
+        "vx": -0.4477,
+        "vy": 0.5276,
+        "motion_type": "circular",
+        "target_class": "drone_proxy",
+        "active": true
+      },
+      {
+        "target_id": "target_04",
+        "x": 64.4557,
+        "y": 43.038,
+        "vx": 0.8828,
+        "vy": 0.0,
+        "motion_type": "patrol",
+        "target_class": "buoy",
+        "active": true
+      },
+      {
+        "target_id": "target_05",
+        "x": 84.0515,
+        "y": 96.8192,
+        "vx": 0.1946,
+        "vy": 0.9982,
+        "motion_type": "moving",
+        "target_class": "relay_unit",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 48.0033,
+        "y": 22.6282,
+        "radius": 10.7714,
+        "intensity": 0.7549,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_02",
+        "hazard_type": "thermal_interference",
+        "x": 64.6857,
+        "y": 78.0506,
+        "radius": 11.6291,
+        "intensity": 0.6611,
+        "moving": false,
+        "vx": 0.0,
+        "vy": 0.0
+      },
+      {
+        "hazard_id": "hazard_03",
+        "hazard_type": "occlusion",
+        "x": 49.6281,
+        "y": 40.2379,
+        "radius": 10.6496,
+        "intensity": 0.6927,
+        "moving": true,
+        "vx": 0.164,
+        "vy": 0.4201
+      }
+    ],
+    "conditions": {
+      "timestamp": 20,
+      "visibility_degradation": 0.4376,
+      "thermal_interference": 0.3496,
+      "em_clutter": 0.1033
+    }
+  }
+]

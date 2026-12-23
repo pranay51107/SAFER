@@ -1,0 +1,159 @@
+{
+  "$defs": {
+    "Position2D": {
+      "description": "2D Cartesian coordinates in simulation world units.",
+      "properties": {
+        "x": {
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "title": "Y",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y"
+      ],
+      "title": "Position2D",
+      "type": "object"
+    },
+    "SharedObservation": {
+      "description": "Standardized noisy sensor observation nested inside `SharedAgentState`.",
+      "properties": {
+        "target_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Target Id"
+        },
+        "x": {
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "title": "Y",
+          "type": "number"
+        },
+        "confidence": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "uncertainty": {
+          "minimum": 0.0,
+          "title": "Uncertainty",
+          "type": "number"
+        },
+        "covariance": {
+          "items": {
+            "items": {
+              "type": "number"
+            },
+            "type": "array"
+          },
+          "title": "Covariance",
+          "type": "array"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "confidence",
+        "uncertainty",
+        "covariance"
+      ],
+      "title": "SharedObservation",
+      "type": "object"
+    }
+  },
+  "description": "Canonical cross-module state exchange record.",
+  "properties": {
+    "simulation_id": {
+      "minLength": 1,
+      "title": "Simulation Id",
+      "type": "string"
+    },
+    "timestamp": {
+      "minimum": 0,
+      "title": "Timestamp",
+      "type": "integer"
+    },
+    "agent_id": {
+      "minLength": 1,
+      "title": "Agent Id",
+      "type": "string"
+    },
+    "agent_type": {
+      "enum": [
+        "optical",
+        "thermal",
+        "radar"
+      ],
+      "title": "Agent Type",
+      "type": "string"
+    },
+    "position": {
+      "$ref": "#/$defs/Position2D"
+    },
+    "observation": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/SharedObservation"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "neighbors": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Neighbors",
+      "type": "array"
+    },
+    "trust_score": {
+      "anyOf": [
+        {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Trust Score"
+    },
+    "health_status": {
+      "default": "active",
+      "enum": [
+        "active",
+        "degraded",
+        "offline"
+      ],
+      "title": "Health Status",
+      "type": "string"
+    }
+  },
+  "required": [
+    "simulation_id",
+    "timestamp",
+    "agent_id",
+    "agent_type",
+    "position"
+  ],
+  "title": "SharedAgentState",
+  "type": "object"
+}

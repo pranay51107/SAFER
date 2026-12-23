@@ -1,0 +1,5 @@
+experiment,simulation_id,agents,steps,rmse,mean_euclidean_error,detection_rate,missed_detection_rate,false_positive_rate_per_scan,mean_uncertainty,valid_observations,fused_estimates,fusion_gain_vs_arithmetic_pct
+Exp 1: Optical Only,exp1_optical_only,10,200,1.5131,1.2553,0.5958,0.4042,0.0385,1.4248,1312,0,
+Exp 2: Hetero (No Fusion),exp2_heterogeneous_no_fusion,10,200,2.7885,2.2918,0.5811,0.4189,0.076,2.5984,2122,0,
+Exp 3: Hetero + Arith Mean,exp3_heterogeneous_ic_fusion_arithmetic_baseline,10,200,2.162,1.7336,0.5811,0.4189,0.076,1.9151,2122,859,0.0
+Exp 3: Hetero + IC Fusion,exp3_heterogeneous_ic_fusion,10,200,1.9937,1.5531,0.5811,0.4189,0.076,1.7209,2122,859,7.78

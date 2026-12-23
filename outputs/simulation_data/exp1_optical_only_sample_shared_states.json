@@ -1,0 +1,174 @@
+[
+  {
+    "simulation_id": "exp1_optical_only",
+    "timestamp": 200,
+    "agent_id": "agent_01",
+    "agent_type": "optical",
+    "position": {
+      "x": 12.6181,
+      "y": 31.918
+    },
+    "observation": null,
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  },
+  {
+    "simulation_id": "exp1_optical_only",
+    "timestamp": 200,
+    "agent_id": "agent_02",
+    "agent_type": "optical",
+    "position": {
+      "x": 61.9364,
+      "y": 69.2346
+    },
+    "observation": null,
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "degraded"
+  },
+  {
+    "simulation_id": "exp1_optical_only",
+    "timestamp": 200,
+    "agent_id": "agent_03",
+    "agent_type": "optical",
+    "position": {
+      "x": 50.7088,
+      "y": 48.2008
+    },
+    "observation": {
+      "target_id": "target_01",
+      "x": 70.8438,
+      "y": 47.0335,
+      "confidence": 0.4671,
+      "uncertainty": 1.2763,
+      "covariance": [
+        [
+          0.977093,
+          -0.04352
+        ],
+        [
+          -0.04352,
+          0.651943
+        ]
+      ]
+    },
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  },
+  {
+    "simulation_id": "exp1_optical_only",
+    "timestamp": 200,
+    "agent_id": "agent_03",
+    "agent_type": "optical",
+    "position": {
+      "x": 50.7088,
+      "y": 48.2008
+    },
+    "observation": {
+      "target_id": "target_03",
+      "x": 73.0142,
+      "y": 60.3191,
+      "confidence": 0.4623,
+      "uncertainty": 1.4421,
+      "covariance": [
+        [
+          1.171597,
+          0.169683
+        ],
+        [
+          0.169683,
+          0.90802
+        ]
+      ]
+    },
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  },
+  {
+    "simulation_id": "exp1_optical_only",
+    "timestamp": 200,
+    "agent_id": "agent_04",
+    "agent_type": "optical",
+    "position": {
+      "x": 81.4754,
+      "y": 11.591
+    },
+    "observation": null,
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  },
+  {
+    "simulation_id": "exp1_optical_only",
+    "timestamp": 200,
+    "agent_id": "agent_05",
+    "agent_type": "optical",
+    "position": {
+      "x": 8.3676,
+      "y": 57.2232
+    },
+    "observation": null,
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  },
+  {
+    "simulation_id": "exp1_optical_only",
+    "timestamp": 200,
+    "agent_id": "agent_06",
+    "agent_type": "optical",
+    "position": {
+      "x": 36.5604,
+      "y": 39.7505
+    },
+    "observation": null,
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "degraded"
+  },
+  {
+    "simulation_id": "exp1_optical_only",
+    "timestamp": 200,
+    "agent_id": "agent_07",
+    "agent_type": "optical",
+    "position": {
+      "x": 54.1354,
+      "y": 29.2926
+    },
+    "observation": null,
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  },
+  {
+    "simulation_id": "exp1_optical_only",
+    "timestamp": 200,
+    "agent_id": "agent_08",
+    "agent_type": "optical",
+    "position": {
+      "x": 39.4371,
+      "y": 20.7537
+    },
+    "observation": null,
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  },
+  {
+    "simulation_id": "exp1_optical_only",
+    "timestamp": 200,
+    "agent_id": "agent_09",
+    "agent_type": "optical",
+    "position": {
+      "x": 22.6125,
+      "y": 85.7378
+    },
+    "observation": null,
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  }
+]
