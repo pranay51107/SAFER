@@ -237,9 +237,9 @@ col5.metric("Mesh PDR", f"{mesh_metrics['packet_delivery_ratio']:.2f}")
 # Main layout
 left_col, right_col = st.columns([3, 2])
 with left_col:
-    st.plotly_chart(build_arena_figure(agents, links, jamming_zone), use_container_width=True)
+    st.plotly_chart(build_arena_figure(agents, links, jamming_zone), width="stretch")
 with right_col:
-    st.plotly_chart(build_consensus_curve(steps, safer_err, base_err), use_container_width=True)
+    st.plotly_chart(build_consensus_curve(steps, safer_err, base_err), width="stretch")
     with st.expander("Agent State Table", expanded=True):
         df = pd.DataFrame(agents)[["id", "status", "trust", "belief", "x", "y"]]
-        st.dataframe(df.round(2), use_container_width=True, hide_index=True)
+        st.dataframe(df.round(2), width="stretch", hide_index=True)
