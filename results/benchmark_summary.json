@@ -1,0 +1,29 @@
+[
+  {
+    "scenario": "baseline_clean",
+    "ticks": 40,
+    "jammed": false,
+    "packet_delivery_ratio": 0.962,
+    "total_bytes": 40640,
+    "total_throttled": 144,
+    "partitions": 1
+  },
+  {
+    "scenario": "high_loss_25pct",
+    "ticks": 40,
+    "jammed": false,
+    "packet_delivery_ratio": 0.756,
+    "total_bytes": 31936,
+    "total_throttled": 144,
+    "partitions": 1
+  },
+  {
+    "scenario": "jammed_center",
+    "ticks": 40,
+    "jammed": true,
+    "packet_delivery_ratio": 0.32,
+    "total_bytes": 13504,
+    "total_throttled": 144,
+    "partitions": 1
+  }
+]
