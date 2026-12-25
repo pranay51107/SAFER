@@ -1,0 +1,36 @@
+{
+  "seed": 42,
+  "ticks": 10,
+  "jamming_enabled": true,
+  "mesh_metrics": {
+    "packet_delivery_ratio": 0.342,
+    "total_bytes": 5440,
+    "total_throttled": 7,
+    "partitions": 1,
+    "in_flight": 17
+  },
+  "trust_states": {
+    "A1": {
+      "expected_trust": 0.5,
+      "eligibility": "INSUFFICIENT_HISTORY"
+    },
+    "A2": {
+      "expected_trust": 0.5,
+      "eligibility": "INSUFFICIENT_HISTORY"
+    },
+    "A3": {
+      "expected_trust": 0.5,
+      "eligibility": "INSUFFICIENT_HISTORY"
+    },
+    "A4": {
+      "expected_trust": 0.5,
+      "eligibility": "INSUFFICIENT_HISTORY"
+    },
+    "A5": {
+      "expected_trust": 0.5,
+      "eligibility": "INSUFFICIENT_HISTORY"
+    }
+  },
+  "safer_mae": 0.0,
+  "arithmetic_mean_mae": 0.7864444444444587
+}

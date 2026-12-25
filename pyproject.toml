@@ -1,10 +1,45 @@
 [project]
 name = "aicuxora-safer"
 version = "0.1.0"
-description = "AICUXORA 2027 Module B SAFER shared contracts"
+description = "AICUXORA 2027 PS-07 SAFER multi-module simulation"
 requires-python = ">=3.11"
 dependencies = [
-    "pydantic>=2.0,<3",
+    "numpy>=1.26",
+    "networkx>=3.2",
+    "pydantic>=2.6,<3",
+    "streamlit>=1.32",
+    "plotly>=5.19",
+    "pandas>=2.2",
+    "matplotlib>=3.8",
+    "pymongo[srv]>=4.6,<5",
+    "argon2-cffi>=23.1",
+    "fastapi==0.168.4",
+    "uvicorn[standard]==0.58.0",
+    "PyJWT[crypto]==2.15.1",
+    "email-validator==2.4.0",
+    "httpx==0.28.1",
+]
+
+[project.optional-dependencies]
+torch = ["torch>=2.2"]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["main", "run_integrated"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = [
+    "backend", "backend.*",
+    "network", "network.*",
+    "frontend", "frontend.*",
+    "evaluation", "evaluation.*",
+    "shared", "shared.*",
+    "experiments", "experiments.*",
 ]
 
 [tool.pytest.ini_options]

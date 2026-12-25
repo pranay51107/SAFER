@@ -1,17 +1,17 @@
 {
   "simulation_id": "sim_001",
-  "seed": 42,
+  "seed": 4242,
   "grid_width": 100.0,
   "grid_height": 100.0,
-  "num_agents": 10,
-  "num_steps": 200,
-  "num_targets": 5,
-  "num_hazards": 3,
+  "num_agents": 5,
+  "num_steps": 4,
+  "num_targets": 2,
+  "num_hazards": 1,
   "dt": 1.0,
   "agent_type_counts": {
-    "optical": 4,
-    "thermal": 3,
-    "radar": 3
+    "optical": 2,
+    "thermal": 2,
+    "radar": 1
   },
   "heterogeneity_jitter": 0.14,
   "agent_overrides": null,
@@ -95,8 +95,8 @@
   "fusion": {
     "enabled": true,
     "use_torch": false,
-    "regularization_eps": 1e-6,
-    "min_eigenvalue": 0.00001,
+    "regularization_eps": 1e-06,
+    "min_eigenvalue": 1e-05,
     "max_condition_number": 100000000.0,
     "conflict_mahalanobis_threshold": 3.0,
     "max_variance_limit": 10000.0

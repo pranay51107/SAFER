@@ -1,0 +1,254 @@
+[
+  {
+    "simulation_id": "sim_001",
+    "timestamp": 1,
+    "agent_id": "agent_01",
+    "agent_type": "optical",
+    "position": {
+      "x": 50.2568,
+      "y": 63.0665
+    },
+    "observation": {
+      "target_id": "target_01",
+      "x": 69.0331,
+      "y": 61.4294,
+      "confidence": 0.7105,
+      "uncertainty": 0.5561,
+      "covariance": [
+        [
+          0.164471,
+          0.004352
+        ],
+        [
+          0.004352,
+          0.144732
+        ]
+      ]
+    },
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  },
+  {
+    "simulation_id": "sim_001",
+    "timestamp": 1,
+    "agent_id": "agent_02",
+    "agent_type": "optical",
+    "position": {
+      "x": 86.0514,
+      "y": 70.0748
+    },
+    "observation": {
+      "target_id": "target_01",
+      "x": 69.3498,
+      "y": 62.1601,
+      "confidence": 0.7578,
+      "uncertainty": 0.5518,
+      "covariance": [
+        [
+          0.161698,
+          -0.004781
+        ],
+        [
+          -0.004781,
+          0.142733
+        ]
+      ]
+    },
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  },
+  {
+    "simulation_id": "sim_001",
+    "timestamp": 1,
+    "agent_id": "agent_03",
+    "agent_type": "thermal",
+    "position": {
+      "x": 65.4711,
+      "y": 8.8197
+    },
+    "observation": null,
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  },
+  {
+    "simulation_id": "sim_001",
+    "timestamp": 1,
+    "agent_id": "agent_04",
+    "agent_type": "thermal",
+    "position": {
+      "x": 86.3409,
+      "y": 43.2175
+    },
+    "observation": {
+      "target_id": "target_01",
+      "x": 69.3002,
+      "y": 60.8672,
+      "confidence": 0.5953,
+      "uncertainty": 1.4153,
+      "covariance": [
+        [
+          0.906764,
+          0.115152
+        ],
+        [
+          0.115152,
+          1.096425
+        ]
+      ]
+    },
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  },
+  {
+    "simulation_id": "sim_001",
+    "timestamp": 1,
+    "agent_id": "agent_05",
+    "agent_type": "radar",
+    "position": {
+      "x": 49.7062,
+      "y": 78.1328
+    },
+    "observation": null,
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  },
+  {
+    "simulation_id": "sim_001",
+    "timestamp": 4,
+    "agent_id": "agent_01",
+    "agent_type": "optical",
+    "position": {
+      "x": 47.8186,
+      "y": 59.8327
+    },
+    "observation": null,
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  },
+  {
+    "simulation_id": "sim_001",
+    "timestamp": 4,
+    "agent_id": "agent_02",
+    "agent_type": "optical",
+    "position": {
+      "x": 82.0735,
+      "y": 70.8359
+    },
+    "observation": {
+      "target_id": "target_01",
+      "x": 68.9344,
+      "y": 61.9631,
+      "confidence": 0.7766,
+      "uncertainty": 0.4676,
+      "covariance": [
+        [
+          0.108985,
+          0.007619
+        ],
+        [
+          0.007619,
+          0.109626
+        ]
+      ]
+    },
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  },
+  {
+    "simulation_id": "sim_001",
+    "timestamp": 4,
+    "agent_id": "agent_03",
+    "agent_type": "thermal",
+    "position": {
+      "x": 62.262,
+      "y": 10.4512
+    },
+    "observation": {
+      "target_id": "target_02",
+      "x": 32.8475,
+      "y": 29.0868,
+      "confidence": 0.569,
+      "uncertainty": 1.9942,
+      "covariance": [
+        [
+          2.205738,
+          0.201205
+        ],
+        [
+          0.201205,
+          1.771129
+        ]
+      ]
+    },
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  },
+  {
+    "simulation_id": "sim_001",
+    "timestamp": 4,
+    "agent_id": "agent_04",
+    "agent_type": "thermal",
+    "position": {
+      "x": 82.7708,
+      "y": 43.681
+    },
+    "observation": {
+      "target_id": "target_01",
+      "x": 69.4021,
+      "y": 61.655,
+      "confidence": 0.6093,
+      "uncertainty": 1.2717,
+      "covariance": [
+        [
+          0.709011,
+          0.067695
+        ],
+        [
+          0.067695,
+          0.908223
+        ]
+      ]
+    },
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  },
+  {
+    "simulation_id": "sim_001",
+    "timestamp": 4,
+    "agent_id": "agent_05",
+    "agent_type": "radar",
+    "position": {
+      "x": 48.6226,
+      "y": 75.175
+    },
+    "observation": {
+      "target_id": "target_01",
+      "x": 66.1978,
+      "y": 62.1139,
+      "confidence": 0.451,
+      "uncertainty": 1.7289,
+      "covariance": [
+        [
+          1.494522,
+          0.0
+        ],
+        [
+          0.0,
+          1.494522
+        ]
+      ]
+    },
+    "neighbors": [],
+    "trust_score": null,
+    "health_status": "active"
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "timestamp": 1,
+    "agent_id": "agent_01",
+    "sensor_type": "optical",
+    "target_id": "target_01",
+    "x": 69.03314232444849,
+    "y": 61.42939198013315,
+    "confidence": 0.7104740182549903,
+    "covariance": [
+      [
+        0.16447050382954975,
+        0.004352447361633316
+      ],
+      [
+        0.004352447361633314,
+        0.14473249407253008
+      ]
+    ],
+    "uncertainty": 0.5560602466478608,
+    "observation_id": "obs_0060c734b4ad529c",
+    "noise_model": "gaussian",
+    "metadata": {
+      "health_status": "active",
+      "estimated_range": null
+    }
+  },
+  {
+    "timestamp": 1,
+    "agent_id": "agent_02",
+    "sensor_type": "optical",
+    "target_id": "target_01",
+    "x": 69.34976785149766,
+    "y": 62.16005179931765,
+    "confidence": 0.757759836055077,
+    "covariance": [
+      [
+        0.16169810973490795,
+        -0.0047807453806717505
+      ],
+      [
+        -0.004780745380671761,
+        0.14273266353939104
+      ]
+    ],
+    "uncertainty": 0.5517524565185904,
+    "observation_id": "obs_bc7ff341a3ae5101",
+    "noise_model": "gaussian",
+    "metadata": {
+      "health_status": "active",
+      "estimated_range": null
+    }
+  },
+  {
+    "timestamp": 1,
+    "agent_id": "agent_04",
+    "sensor_type": "thermal",
+    "target_id": "target_01",
+    "x": 69.30023709475675,
+    "y": 60.86716787526551,
+    "confidence": 0.5952515667624925,
+    "covariance": [
+      [
+        0.9067637764322345,
+        0.11515182340875728
+      ],
+      [
+        0.11515182340875728,
+        1.0964247962379257
+      ]
+    ],
+    "uncertainty": 1.4153404440876265,
+    "observation_id": "obs_88490d040404275e",
+    "noise_model": "gaussian",
+    "metadata": {
+      "health_status": "active",
+      "estimated_range": null
+    }
+  },
+  {
+    "timestamp": 2,
+    "agent_id": "agent_01",
+    "sensor_type": "optical",
+    "target_id": "target_01",
+    "x": 69.4663192601497,
+    "y": 61.825131899256526,
+    "confidence": 0.7016226058379662,
+    "covariance": [
+      [
+        0.15978859275248514,
+        -0.008015423376525527
+      ],
+      [
+        -0.008015423376525523,
+        0.17696408418975967
+      ]
+    ],
+    "uncertainty": 0.5803039522028476,
+    "observation_id": "obs_db6ad6e74e6237b0",
+    "noise_model": "gaussian",
+    "metadata": {
+      "health_status": "active",
+      "estimated_range": null
+    }
+  },
+  {
+    "timestamp": 2,
+    "agent_id": "agent_02",
+    "sensor_type": "optical",
+    "target_id": "target_01",
+    "x": 69.4113749577674,
+    "y": 61.52451046905633,
+    "confidence": 0.7644131547207744,
+    "covariance": [
+      [
+        0.127499588526378,
+        -0.0029875352065617407
+      ],
+      [
+        -0.002987535206561739,
+        0.14559129120234632
+      ]
+    ],
+    "uncertainty": 0.522580979111108,
+    "observation_id": "obs_575f6fba2bc76653",
+    "noise_model": "gaussian",
+    "metadata": {
+      "health_status": "active",
+      "estimated_range": null
+    }
+  },
+  {
+    "timestamp": 2,
+    "agent_id": "agent_03",
+    "sensor_type": "thermal",
+    "target_id": "target_02",
+    "x": 31.364036120386466,
+    "y": 30.59816072645478,
+    "confidence": 0.5531996629396012,
+    "covariance": [
+      [
+        2.119994845544093,
+        -0.28697473983865657
+      ],
+      [
+        -0.28697473983865673,
+        2.499347297205234
+      ]
+    ],
+    "uncertainty": 2.149265489126303,
+    "observation_id": "obs_ad0fedc2fdf2ea31",
+    "noise_model": "gaussian",
+    "metadata": {
+      "health_status": "active",
+      "estimated_range": null
+    }
+  },
+  {
+    "timestamp": 2,
+    "agent_id": "agent_04",
+    "sensor_type": "thermal",
+    "target_id": "target_01",
+    "x": 70.33222910192981,
+    "y": 63.14603897313781,
+    "confidence": 0.6000530346036698,
+    "covariance": [
+      [
+        0.8391370439440305,
+        -0.10221287574013464
+      ],
+      [
+        -0.10221287574013464,
+        1.0275644352870255
+      ]
+    ],
+    "uncertainty": 1.3662728421625954,
+    "observation_id": "obs_0469a7184e4dcad1",
+    "noise_model": "gaussian",
+    "metadata": {
+      "health_status": "active",
+      "estimated_range": null
+    }
+  },
+  {
+    "timestamp": 2,
+    "agent_id": "agent_05",
+    "sensor_type": "radar",
+    "target_id": null,
+    "x": 5.846309637311753,
+    "y": 22.222980812972747,
+    "confidence": 0.06,
+    "covariance": [
+      [
+        11.371266316732319,
+        0.0
+      ],
+      [
+        0.0,
+        11.371266316732319
+      ]
+    ],
+    "uncertainty": 4.768913150128092,
+    "observation_id": "obs_3bce0ff1203efc2a",
+    "noise_model": "polar_gaussian",
+    "metadata": {
+      "health_status": "active",
+      "estimated_range": null
+    }
+  },
+  {
+    "timestamp": 3,
+    "agent_id": "agent_01",
+    "sensor_type": "optical",
+    "target_id": "target_01",
+    "x": 69.20883680747872,
+    "y": 61.45393384171421,
+    "confidence": 0.6923092639337179,
+    "covariance": [
+      [
+        0.17129756353358402,
+        0.0024797333070133787
+      ],
+      [
+        0.002479733307013376,
+        0.19647204138055743
+      ]
+    ],
+    "uncertainty": 0.6064401082663823,
+    "observation_id": "obs_c1be86ace6ccd22a",
+    "noise_model": "gaussian",
+    "metadata": {
+      "health_status": "active",
+      "estimated_range": null
+    }
+  },
+  {
+    "timestamp": 3,
+    "agent_id": "agent_02",
+    "sensor_type": "optical",
+    "target_id": "target_01",
+    "x": 69.15717375372752,
+    "y": 61.77867331923229,
+    "confidence": 0.770696066807055,
+    "covariance": [
+      [
+        0.1279610808392168,
+        -0.006316573370897628
+      ],
+      [
+        -0.006316573370897634,
+        0.11650258007644296
+      ]
+    ],
+    "uncertainty": 0.49443266570450195,
+    "observation_id": "obs_6a7f198e1c01d48e",
+    "noise_model": "gaussian",
+    "metadata": {
+      "health_status": "active",
+      "estimated_range": null
+    }
+  },
+  {
+    "timestamp": 3,
+    "agent_id": "agent_04",
+    "sensor_type": "thermal",
+    "target_id": "target_01",
+    "x": 68.49711882422146,
+    "y": 61.42628798180681,
+    "confidence": 0.6047555116971706,
+    "covariance": [
+      [
+        0.9901191438530575,
+        -0.045609517418823145
+      ],
+      [
+        -0.045609517418823145,
+        0.7478744940054312
+      ]
+    ],
+    "uncertainty": 1.318329866861283,
+    "observation_id": "obs_c62080d6a857c9b0",
+    "noise_model": "gaussian",
+    "metadata": {
+      "health_status": "active",
+      "estimated_range": null
+    }
+  },
+  {
+    "timestamp": 4,
+    "agent_id": "agent_02",
+    "sensor_type": "optical",
+    "target_id": "target_01",
+    "x": 68.93443296440097,
+    "y": 61.96305684302765,
+    "confidence": 0.7765554460677861,
+    "covariance": [
+      [
+        0.10898464884718918,
+        0.0076192065199744505
+      ],
+      [
+        0.0076192065199744575,
+        0.10962592285821718
+      ]
+    ],
+    "uncertainty": 0.46755809447105756,
+    "observation_id": "obs_df9d9c17901b6c99",
+    "noise_model": "gaussian",
+    "metadata": {
+      "health_status": "active",
+      "estimated_range": null
+    }
+  },
+  {
+    "timestamp": 4,
+    "agent_id": "agent_03",
+    "sensor_type": "thermal",
+    "target_id": "target_02",
+    "x": 32.84750690744977,
+    "y": 29.086768098026184,
+    "confidence": 0.5689635501866794,
+    "covariance": [
+      [
+        2.20573766461544,
+        0.20120480965952278
+      ],
+      [
+        0.20120480965952284,
+        1.7711287547763144
+      ]
+    ],
+    "uncertainty": 1.994208218665181,
+    "observation_id": "obs_d38c4887284fe573",
+    "noise_model": "gaussian",
+    "metadata": {
+      "health_status": "active",
+      "estimated_range": null
+    }
+  },
+  {
+    "timestamp": 4,
+    "agent_id": "agent_04",
+    "sensor_type": "thermal",
+    "target_id": "target_01",
+    "x": 69.4021126173602,
+    "y": 61.65498432913021,
+    "confidence": 0.6093458895904519,
+    "covariance": [
+      [
+        0.709011064195026,
+        0.06769464402087413
+      ],
+      [
+        0.06769464402087413,
+        0.9082233792872462
+      ]
+    ],
+    "uncertainty": 1.2717053288723266,
+    "observation_id": "obs_555e7bc3f6a85f0a",
+    "noise_model": "gaussian",
+    "metadata": {
+      "health_status": "active",
+      "estimated_range": null
+    }
+  },
+  {
+    "timestamp": 4,
+    "agent_id": "agent_05",
+    "sensor_type": "radar",
+    "target_id": "target_01",
+    "x": 66.19779732403077,
+    "y": 62.11387443580951,
+    "confidence": 0.4509578742559666,
+    "covariance": [
+      [
+        1.4945219354278674,
+        0.0
+      ],
+      [
+        0.0,
+        1.4945219354278674
+      ]
+    ],
+    "uncertainty": 1.7288851525927726,
+    "observation_id": "obs_8810e83ba1dd88e9",
+    "noise_model": "polar_gaussian",
+    "metadata": {
+      "health_status": "active",
+      "estimated_range": null
+    }
+  }
+]

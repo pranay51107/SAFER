@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "C:\\Users\\Hogwards\\OneDrive\\Desktop\\PS07-SAFER\\outputs\\byzantine\\byzantine_benchmark.csv",
+    "C:\\Users\\Hogwards\\OneDrive\\Desktop\\PS07-SAFER\\outputs\\byzantine\\advanced\\advanced_benchmark.csv"
+  ],
+  "combined_row_count": 1064,
+  "null_rmse_rows": 12,
+  "notes": [
+    "Evaluator malicious labels are not part of M1/M2/M4 inputs.",
+    "The corrected and advanced datasets remain separately identified.",
+    "No real distributed consensus or cryptographic identity is claimed."
+  ]
+}

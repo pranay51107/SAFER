@@ -95,8 +95,8 @@
   "fusion": {
     "enabled": true,
     "use_torch": false,
-    "regularization_eps": 1e-6,
-    "min_eigenvalue": 0.00001,
+    "regularization_eps": 1e-06,
+    "min_eigenvalue": 1e-05,
     "max_condition_number": 100000000.0,
     "conflict_mahalanobis_threshold": 3.0,
     "max_variance_limit": 10000.0

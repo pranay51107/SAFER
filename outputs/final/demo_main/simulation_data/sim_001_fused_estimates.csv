@@ -1,0 +1,7 @@
+target_id,timestamp,x,y,uncertainty,confidence,observation_count,is_conflicting,max_mahalanobis_distance,method,source_agents
+target_01,1,69.2202,61.7429,0.3768,0.6878,3,False,1.1605,inverse_covariance,"agent_01,agent_02,agent_04"
+target_01,2,69.5154,61.7736,0.3734,0.6887,3,False,1.7116,inverse_covariance,"agent_01,agent_02,agent_04"
+target_02,2,31.364,30.5982,2.1493,0.5532,1,False,0.0,inverse_covariance,agent_03
+target_01,3,69.1364,61.6349,0.367,0.6893,3,False,0.6991,inverse_covariance,"agent_01,agent_02,agent_04"
+target_01,4,68.8319,61.9295,0.425,0.6123,3,False,2.16,inverse_covariance,"agent_02,agent_04,agent_05"
+target_02,4,32.8475,29.0868,1.9942,0.569,1,False,0.0,inverse_covariance,agent_03

@@ -1,0 +1,60 @@
+{
+  "seed": 42,
+  "ticks": 10,
+  "jamming_enabled": true,
+  "mesh_metrics": {
+    "packet_delivery_ratio": 0.537,
+    "total_bytes": 15040,
+    "total_throttled": 7,
+    "partitions": 1,
+    "in_flight": 46
+  },
+  "trust_states": {
+    "A1": {
+      "expected_trust": 0.8333333333333334,
+      "eligibility": "ELIGIBLE"
+    },
+    "A10": {
+      "expected_trust": 0.8333333333333334,
+      "eligibility": "ELIGIBLE"
+    },
+    "A2": {
+      "expected_trust": 0.8333333333333334,
+      "eligibility": "ELIGIBLE"
+    },
+    "A3": {
+      "expected_trust": 0.8333333333333334,
+      "eligibility": "ELIGIBLE"
+    },
+    "A4": {
+      "expected_trust": 0.8333333333333334,
+      "eligibility": "ELIGIBLE"
+    },
+    "A5": {
+      "expected_trust": 0.8333333333333334,
+      "eligibility": "ELIGIBLE"
+    },
+    "A6": {
+      "expected_trust": 0.25,
+      "eligibility": "INSUFFICIENT_HISTORY"
+    },
+    "A7": {
+      "expected_trust": 0.8333333333333334,
+      "eligibility": "ELIGIBLE"
+    },
+    "A8": {
+      "expected_trust": 0.8333333333333334,
+      "eligibility": "ELIGIBLE"
+    },
+    "A9": {
+      "expected_trust": 0.8333333333333334,
+      "eligibility": "ELIGIBLE"
+    }
+  },
+  "safer_mae": 0.8653194519642625,
+  "safer_rmse": 0.8660270405291336,
+  "safer_valid_estimate_count": 5,
+  "arithmetic_mean_mae": 15.497659334760796,
+  "arithmetic_mean_rmse": 28.063253873304888,
+  "baseline_valid_estimate_count": 9
+}

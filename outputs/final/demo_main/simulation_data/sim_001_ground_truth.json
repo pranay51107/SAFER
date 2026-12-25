@@ -1,0 +1,227 @@
+[
+  {
+    "simulation_id": "sim_001",
+    "timestamp": 0,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 69.1931,
+        "y": 61.6611,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 32.1419,
+        "y": 28.2034,
+        "vx": 0.4374,
+        "vy": 0.6191,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 38.6858,
+        "y": 34.3404,
+        "radius": 12.7178,
+        "intensity": 0.8253,
+        "moving": true,
+        "vx": -0.4491,
+        "vy": 0.164
+      }
+    ],
+    "conditions": {
+      "timestamp": 0,
+      "visibility_degradation": 0.28,
+      "thermal_interference": 0.3648,
+      "em_clutter": 0.2371
+    }
+  },
+  {
+    "simulation_id": "sim_001",
+    "timestamp": 1,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 69.1931,
+        "y": 61.6611,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 32.5639,
+        "y": 28.833,
+        "vx": 0.422,
+        "vy": 0.6296,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 38.2462,
+        "y": 34.5283,
+        "radius": 12.7178,
+        "intensity": 0.8253,
+        "moving": true,
+        "vx": -0.4396,
+        "vy": 0.1879
+      }
+    ],
+    "conditions": {
+      "timestamp": 1,
+      "visibility_degradation": 0.2912,
+      "thermal_interference": 0.3682,
+      "em_clutter": 0.2319
+    }
+  },
+  {
+    "simulation_id": "sim_001",
+    "timestamp": 2,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 69.1931,
+        "y": 61.6611,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 33.0788,
+        "y": 29.3893,
+        "vx": 0.5149,
+        "vy": 0.5563,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 37.8229,
+        "y": 34.7506,
+        "radius": 12.7178,
+        "intensity": 0.8253,
+        "moving": true,
+        "vx": -0.4233,
+        "vy": 0.2223
+      }
+    ],
+    "conditions": {
+      "timestamp": 2,
+      "visibility_degradation": 0.3023,
+      "thermal_interference": 0.3712,
+      "em_clutter": 0.2262
+    }
+  },
+  {
+    "simulation_id": "sim_001",
+    "timestamp": 3,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 69.1931,
+        "y": 61.6611,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 33.63,
+        "y": 29.9095,
+        "vx": 0.5513,
+        "vy": 0.5202,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 37.4209,
+        "y": 35.0094,
+        "radius": 12.7178,
+        "intensity": 0.8253,
+        "moving": true,
+        "vx": -0.402,
+        "vy": 0.2588
+      }
+    ],
+    "conditions": {
+      "timestamp": 3,
+      "visibility_degradation": 0.3133,
+      "thermal_interference": 0.3738,
+      "em_clutter": 0.2201
+    }
+  },
+  {
+    "simulation_id": "sim_001",
+    "timestamp": 4,
+    "targets": [
+      {
+        "target_id": "target_01",
+        "x": 69.1931,
+        "y": 61.6611,
+        "vx": 0.0,
+        "vy": 0.0,
+        "motion_type": "stationary",
+        "target_class": "beacon",
+        "active": true
+      },
+      {
+        "target_id": "target_02",
+        "x": 34.196,
+        "y": 30.4137,
+        "vx": 0.5659,
+        "vy": 0.5042,
+        "motion_type": "moving",
+        "target_class": "rover",
+        "active": true
+      }
+    ],
+    "hazards": [
+      {
+        "hazard_id": "hazard_01",
+        "hazard_type": "visibility_degradation",
+        "x": 36.9824,
+        "y": 35.1999,
+        "radius": 12.7178,
+        "intensity": 0.8253,
+        "moving": true,
+        "vx": -0.4385,
+        "vy": 0.1905
+      }
+    ],
+    "conditions": {
+      "timestamp": 4,
+      "visibility_degradation": 0.3241,
+      "thermal_interference": 0.3759,
+      "em_clutter": 0.2137
+    }
+  }
+]

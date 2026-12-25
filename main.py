@@ -6,10 +6,11 @@ import argparse
 from pathlib import Path
 from typing import Optional
 
-from config import FusionConfig, SimulationConfig
-from experiments.run_experiments import run_all_experiments
-from simulation.engine import Simulation
-from visualization.plots import generate_all_simulation_plots
+from shared.config.simulation import FusionConfig, SimulationConfig
+from experiments.scripts.run_experiments import run_all_experiments
+from backend.simulation.engine import Simulation
+from frontend.dashboard.components.plots import generate_all_simulation_plots
+from backend.persistence.manager import PersistenceManager
 
 
 def parse_args(argv: Optional[list[str]] = None) -> argparse.Namespace:
@@ -72,7 +73,8 @@ def main(argv: Optional[list[str]] = None) -> int:
             output_dir=args.output_dir,
         )
 
-    sim = Simulation(cfg)
+    persistence = PersistenceManager()
+    sim = Simulation(cfg, persistence=persistence)
     sim.initialize()
     metrics = sim.run()
     exported = sim.export_results(args.output_dir)
@@ -92,11 +94,24 @@ def main(argv: Optional[list[str]] = None) -> int:
     print(f"Detection Rate       : {overall['detection_rate']:.4f} (Missed: {overall['missed_detection_rate']:.4f})")
     print(f"FP Rate / Scan       : {overall['false_positive_rate_per_scan']:.4f}")
     print(f"Unfused Sensor RMSE  : {overall['rmse']}")
-    print(f"Arith Mean RMSE      : {avg['rmse']} (Multi-sensor: {avg['multi_sensor_rmse']})")
-    print(f"IC Fusion RMSE       : {ic['rmse']} (Multi-sensor: {ic['multi_sensor_rmse']})")
+    arith_rmse = avg["rmse"] if avg["rmse"] is not None else "N/A"
+    arith_multi = avg["multi_sensor_rmse"] if avg["multi_sensor_rmse"] is not None else "N/A"
+    ic_rmse = ic["rmse"] if ic["rmse"] is not None else "N/A"
+    ic_multi = ic["multi_sensor_rmse"] if ic["multi_sensor_rmse"] is not None else "N/A"
+    arith_gain = coop["fusion_improvement_vs_arithmetic_rmse_pct"]
+    arith_multi_gain = coop["fusion_improvement_vs_arithmetic_multi_sensor_rmse_pct"]
     print(
-        f"IC Gain vs Arith     : {coop['fusion_improvement_vs_arithmetic_rmse_pct']}% overall | "
-        f"{coop['fusion_improvement_vs_arithmetic_multi_sensor_rmse_pct']}% multi-sensor"
+        f"Arith Mean RMSE      : {arith_rmse} "
+        f"(Multi-sensor: {arith_multi})"
+    )
+    print(
+        f"IC Fusion RMSE       : {ic_rmse} "
+        f"(Multi-sensor: {ic_multi})"
+    )
+    print(
+        f"IC Gain vs Arith     : "
+        f"{arith_gain if arith_gain is not None else 'N/A'}% overall | "
+        f"{arith_multi_gain if arith_multi_gain is not None else 'N/A'}% multi-sensor"
     )
     print(f"Exported artifacts   : {len(exported)} data/metric files, {len(plot_paths)} plots")
     return 0
