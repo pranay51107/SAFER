@@ -7,6 +7,7 @@ export class ApiError extends Error {
     message: string,
     readonly status: number,
     readonly requestId?: string,
+    readonly details?: ApiErrorShape["details"],
   ) {
     super(message);
     this.name = "ApiError";
@@ -30,6 +31,18 @@ function friendlyError(status: number, message?: string): string {
   return message ?? "The request could not be completed.";
 }
 
+function validationDetails(value: unknown): ApiErrorShape["details"] {
+  if (!Array.isArray(value)) return undefined;
+  const details = value.flatMap((item) => {
+    if (typeof item !== "object" || item === null) return [];
+    const detail = item as { field?: unknown; message?: unknown };
+    return typeof detail.field === "string" && typeof detail.message === "string"
+      ? [{ field: detail.field, message: detail.message }]
+      : [];
+  });
+  return details.length > 0 ? details : undefined;
+}
+
 export async function apiRequest<T>(
   path: string,
   accessToken: string | undefined,
@@ -50,6 +63,7 @@ export async function apiRequest<T>(
       friendlyError(response.status, body?.message),
       response.status,
       body?.request_id ?? response.headers.get("X-Request-ID") ?? undefined,
+      validationDetails(body?.details),
     );
   }
   return (await response.json()) as T;
@@ -66,6 +80,7 @@ export async function apiDownload(path: string, accessToken: string | undefined)
       friendlyError(response.status, body?.message),
       response.status,
       body?.request_id ?? response.headers.get("X-Request-ID") ?? undefined,
+      validationDetails(body?.details),
     );
   }
   return response.blob();

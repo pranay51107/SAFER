@@ -1,5 +1,5 @@
 import { NavLink, Outlet } from "react-router-dom";
-import { navigationForRole } from "../utils/navigation";
+import { defaultPathForRole, navigationForRole } from "../utils/navigation";
 import { StateMessage } from "../components/ui";
 import { useNativeAuth } from "../components/AuthProvider";
 
@@ -11,7 +11,7 @@ export function AppLayout() {
   return (
     <div className="app-shell">
       <aside className="sidebar">
-        <NavLink to="/overview" className="brand"><span className="brand-mark">S</span><span>SAFER<small>INTELLIGENCE SYSTEMS</small></span></NavLink>
+        <NavLink to={defaultPathForRole(principal.role)} className="brand"><span className="brand-mark">S</span><span>SAFER<small>INTELLIGENCE SYSTEMS</small></span></NavLink>
         <p className="nav-caption">WORKSPACE</p>
         <nav aria-label="Primary navigation">
           {navigationForRole(principal.role).map((item) => (

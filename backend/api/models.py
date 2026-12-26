@@ -4,7 +4,16 @@ from datetime import datetime
 from enum import Enum
 from typing import Any
 
-from pydantic import BaseModel, ConfigDict, EmailStr, Field
+from pydantic import (
+    AliasChoices,
+    BaseModel,
+    ConfigDict,
+    EmailStr,
+    Field,
+    ValidationInfo,
+    field_validator,
+    model_validator,
+)
 
 
 class UserRole(str, Enum):
@@ -106,9 +115,54 @@ class LatestDecisionResponse(BaseModel):
 class RunCreateRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
-    ticks: int = Field(default=10, ge=1, le=100)
+    ticks: int = Field(
+        default=10,
+        ge=1,
+        le=100,
+        validation_alias=AliasChoices("ticks", "ticks_per_simulation"),
+    )
     seed: int = Field(default=42, ge=0, le=2**32 - 1)
-    jamming_enabled: bool = True
+    jamming_enabled: bool = Field(
+        default=True,
+        validation_alias=AliasChoices("jamming_enabled", "simulated_jamming"),
+    )
+    total_agents: int = Field(default=10, ge=5, le=25)
+    byzantine_agents: int = Field(default=1, ge=0)
+    original_seed: int | None = Field(default=None, ge=0, le=2**32 - 1)
+    batch_id: str | None = Field(default=None, min_length=1, max_length=128)
+    run_index: int = Field(default=1, ge=1)
+    run_count: int = Field(
+        default=1,
+        ge=1,
+        le=100,
+        validation_alias=AliasChoices("run_count", "number_of_simulations"),
+    )
+
+    @model_validator(mode="before")
+    @classmethod
+    def derive_seed_from_original_seed(cls, values: Any) -> Any:
+        if isinstance(values, dict) and "seed" not in values and "original_seed" in values:
+            values = values.copy()
+            values["seed"] = values["original_seed"]
+        return values
+
+    @field_validator("byzantine_agents")
+    @classmethod
+    def byzantine_agents_within_total(cls, value: int, info: ValidationInfo) -> int:
+        total_agents = info.data.get("total_agents")
+        if total_agents is not None and value > total_agents:
+            raise ValueError("Byzantine agents cannot exceed total agents")
+        return value
+
+    @model_validator(mode="after")
+    def validate_agent_and_batch_configuration(self) -> "RunCreateRequest":
+        if self.run_index > self.run_count:
+            raise ValueError("Run index cannot exceed the number of runs")
+        if self.run_count > 1 and self.batch_id is None:
+            raise ValueError("A batch identifier is required for multiple runs")
+        if self.original_seed is None:
+            self.original_seed = self.seed
+        return self
 
 
 class RunSummary(BaseModel):
@@ -117,6 +171,7 @@ class RunSummary(BaseModel):
     created_at: datetime
     updated_at: datetime
     configuration: RunCreateRequest
+    progress: dict[str, Any] | None = None
     failure_code: str | None = None
 
 
@@ -202,3 +257,4 @@ class ErrorResponse(BaseModel):
     error: str
     message: str
     request_id: str | None = None
+    details: list[dict[str, str]] | None = None

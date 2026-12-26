@@ -84,6 +84,17 @@ def _page(items: list[dict[str, Any]], page: int, page_size: int, total: int, av
     )
 
 
+def _result_items_with_run_context(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    return [
+        {
+            **row["item"],
+            "run_id": row["run_id"],
+            "run_completed_at": row.get("completed_at"),
+        }
+        for row in rows
+    ]
+
+
 def _run_summary(run: dict[str, Any]) -> RunSummary:
     return RunSummary(
         run_id=run["run_id"],
@@ -91,6 +102,7 @@ def _run_summary(run: dict[str, Any]) -> RunSummary:
         created_at=run["created_at"],
         updated_at=run["updated_at"],
         configuration=RunCreateRequest.model_validate(run["configuration"]),
+        progress=run.get("progress"),
         failure_code=run.get("failure_code"),
     )
 
@@ -501,7 +513,7 @@ def list_agents(
         item_filter={"agent_id": agent_id} if agent_id else None,
         run_type=_visible_run_type(principal),
     )
-    return _page([row["item"] for row in rows], page, page_size, total)
+    return _page(_result_items_with_run_context(rows), page, page_size, total)
 
 
 @router.get("/agents/{agent_id}")
@@ -566,6 +578,7 @@ def list_evidence(
     request: Request,
     page: int = Query(default=1, ge=1),
     page_size: int = Query(default=50, ge=1, le=500),
+    q: str | None = Query(default=None, max_length=80),
     principal: ApiPrincipal = Depends(require_permission("evidence:read")),
 ) -> PageResponse:
     _check_page_size(request, page_size)
@@ -575,8 +588,9 @@ def list_evidence(
         page=page,
         page_size=page_size,
         run_type=_visible_run_type(principal),
+        search=q,
     )
-    return _page([row["item"] for row in rows], page, page_size, total)
+    return _page(_result_items_with_run_context(rows), page, page_size, total)
 
 
 @router.get("/evidence/{evidence_id}")
@@ -612,7 +626,7 @@ def list_validations(
         page_size=page_size,
         run_type=_visible_run_type(principal),
     )
-    return _page([row["item"] for row in rows], page, page_size, total)
+    return _page(_result_items_with_run_context(rows), page, page_size, total)
 
 
 @router.get("/decisions", response_model=PageResponse)
@@ -630,7 +644,7 @@ def list_decisions(
         page_size=page_size,
         run_type=_visible_run_type(principal),
     )
-    return _page([row["item"] for row in rows], page, page_size, total)
+    return _page(_result_items_with_run_context(rows), page, page_size, total)
 
 
 @router.get("/decisions/latest", response_model=LatestDecisionResponse)
@@ -687,7 +701,7 @@ def network_events(
         run_type=_visible_run_type(principal),
     )
     return _page(
-        [row["item"] for row in rows],
+        _result_items_with_run_context(rows),
         page,
         page_size,
         total,
@@ -785,6 +799,11 @@ def create_experiment(
     idempotency_key: str | None = Header(default=None, alias="Idempotency-Key"),
     principal: ApiPrincipal = Depends(require_permission("experiments:run")),
 ) -> RunSummary:
+    if run_request.total_agents != 10 or run_request.byzantine_agents != 1:
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail="Agent composition controls are available only for operational simulations",
+        )
     run, created = _create_run(request, run_request, principal, idempotency_key, "experiment")
     if not created:
         response.status_code = status.HTTP_200_OK
@@ -1137,6 +1156,20 @@ def invite_user(
     )
 
 
+def _find_own_admin_account(users: Any, principal: ApiPrincipal) -> dict[str, Any] | None:
+    return users.find_one(
+        {
+            "$or": [
+                {"native_subject": principal.subject},
+                {"auth0_sub": principal.subject},
+                {"user_id": principal.subject},
+            ],
+            "organization_id": principal.organization_id,
+        },
+        {"_id": 0, "user_id": 1},
+    )
+
+
 @router.post("/admin/users/{user_id}/password-reset", response_model=InvitationResponse)
 def reset_native_password(
     user_id: str,
@@ -1144,6 +1177,12 @@ def reset_native_password(
     principal: ApiPrincipal = Depends(require_permission("admin:users:manage")),
 ) -> InvitationResponse:
     users = request.app.state.database.require_database()["safer_api_users"]
+    own_account = _find_own_admin_account(users, principal)
+    if own_account and own_account.get("user_id") == user_id:
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail="Administrators cannot reset their own account here",
+        )
     account = users.find_one(
         {"user_id": user_id, "organization_id": principal.organization_id},
         {"_id": 0, "email": 1, "role": 1},
@@ -1189,17 +1228,7 @@ def update_user_role(
     if body.role is UserRole.ADMINISTRATOR:
         raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail="Role change is not permitted")
     users = request.app.state.database.require_database()["safer_api_users"]
-    own_account = users.find_one(
-        {
-            "$or": [
-                {"native_subject": principal.subject},
-                {"auth0_sub": principal.subject},
-                {"user_id": principal.subject},
-            ],
-            "organization_id": principal.organization_id,
-        },
-        {"_id": 0, "user_id": 1},
-    )
+    own_account = _find_own_admin_account(users, principal)
     if own_account and own_account.get("user_id") == user_id:
         raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail="Administrators cannot change their own role")
     result = users.update_one(
@@ -1225,17 +1254,7 @@ def update_user_status(
     principal: ApiPrincipal = Depends(require_permission("admin:users:manage")),
 ) -> dict[str, Any]:
     users = request.app.state.database.require_database()["safer_api_users"]
-    own_account = users.find_one(
-        {
-            "$or": [
-                {"native_subject": principal.subject},
-                {"auth0_sub": principal.subject},
-                {"user_id": principal.subject},
-            ],
-            "organization_id": principal.organization_id,
-        },
-        {"_id": 0, "user_id": 1},
-    )
+    own_account = _find_own_admin_account(users, principal)
     if body.status == "disabled" and own_account and own_account.get("user_id") == user_id:
         raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail="Administrators cannot disable their own account")
     result = users.update_one(

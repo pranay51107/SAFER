@@ -11,6 +11,18 @@ export interface Principal {
   organization_id: string;
 }
 
+export interface RunCreateRequest {
+  ticks_per_simulation: number;
+  seed: number;
+  original_seed: number;
+  simulated_jamming: boolean;
+  batch_id: string;
+  run_index: number;
+  number_of_simulations: number;
+  total_agents?: number;
+  byzantine_agents?: number;
+}
+
 export interface PageResponse<T> {
   items: T[];
   page: number;
@@ -28,7 +40,21 @@ export interface RunSummary {
     ticks: number;
     seed: number;
     jamming_enabled: boolean;
+    total_agents?: number;
+    byzantine_agents?: number;
+    original_seed?: number;
+    batch_id?: string | null;
+    run_index?: number;
+    run_count?: number;
   };
+  progress?: {
+    current_simulation: number;
+    total_simulations: number;
+    current_tick: number;
+    total_ticks: number;
+    stage: string;
+    updated_at: string;
+  } | null;
   failure_code?: string | null;
 }
 
@@ -39,7 +65,7 @@ export interface SimulationResult {
     seed: number;
     ticks: number;
     jamming_enabled: boolean;
-    mesh_metrics: Record<string, number>;
+    mesh_metrics: Record<string, number | null>;
     trust_states: Record<string, { expected_trust: number; eligibility: string }>;
     agents: Array<Record<string, unknown>>;
     evidence: Array<Record<string, unknown>>;
@@ -58,4 +84,5 @@ export interface ApiErrorShape {
   error: string;
   message: string;
   request_id?: string | null;
+  details?: Array<{ field: string; message: string }>;
 }

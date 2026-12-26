@@ -2,7 +2,7 @@ import argparse
 from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
-from typing import Dict
+from typing import Any, Callable, Dict
 from backend.core.config import SAFERConfig
 from backend.core.models import (
     EvidenceRecord,
@@ -20,7 +20,14 @@ from backend.persistence.manager import PersistenceManager
 from evaluation.metrics import calculate_error_metrics
 
 
-def build_agents(n: int = 6) -> Dict[str, AgentState]:
+def build_agents(n: int = 6, byzantine_agents: int = 0) -> Dict[str, AgentState]:
+    if n < 1 or byzantine_agents < 0 or byzantine_agents > n:
+        raise ValueError("Byzantine agent count must be between zero and total agents")
+    ids = [f"A{i + 1}" for i in range(n)]
+    attack_priority = (["A6"] if "A6" in ids else []) + [
+        agent_id for agent_id in ids if agent_id != "A6"
+    ]
+    byzantine_ids = set(attack_priority[:byzantine_agents])
     agents: Dict[str, AgentState] = {}
     for i in range(n):
         aid = f"A{i+1}"
@@ -32,7 +39,7 @@ def build_agents(n: int = 6) -> Dict[str, AgentState]:
             sensor_type=sensor_type,
             sensor_range=150.0,
             comm_range=220.0,
-            attack_type=AttackType.NONE,
+            attack_type=AttackType.BYZANTINE if aid in byzantine_ids else AttackType.NONE,
             collective_estimate=(350.0, 220.0),
         )
     return agents
@@ -44,16 +51,28 @@ def run_integrated_simulation(
     seed: int = 42,
     output_dir: str | Path = Path("outputs") / "final" / "demo_integrated",
     *,
+    num_agents: int = 10,
+    byzantine_agents: int = 1,
+    progress_callback: Callable[[dict[str, Any]], None] | None = None,
     persistence: PersistenceManager | None = None,
     write_output: bool = True,
     verbose: bool = True,
 ) -> dict:
+    if not 5 <= num_agents <= 25:
+        raise ValueError("Total agents must be between 5 and 25")
+    if not 0 <= byzantine_agents <= num_agents:
+        raise ValueError("Byzantine agents cannot exceed total agents")
     persistence = persistence or PersistenceManager()
     persistence.begin_run(
         experiment_name="integrated_mesh_demo",
         seed=seed,
-        configuration={"ticks": ticks, "jamming_enabled": jammed},
-        agent_count=10,
+        configuration={
+            "ticks": ticks,
+            "jamming_enabled": jammed,
+            "total_agents": num_agents,
+            "byzantine_agents": byzantine_agents,
+        },
+        agent_count=num_agents,
     )
     net = DecentralizedMeshNetwork(
         base_packet_loss=0.05,
@@ -67,12 +86,16 @@ def run_integrated_simulation(
     cfg.trust.minimum_validation_count = 3
     cfg.trust.ground_truth_enabled = False
     engine = SAFEREngine(config=cfg, persistence=persistence)
-    agents = build_agents(n=10)
+    agents = build_agents(n=num_agents, byzantine_agents=byzantine_agents)
     for agent_id, agent in agents.items():
         persistence.persist_agent(
             agent_id,
             agent.sensor_type.value,
-            {"position": list(agent.position), "comm_range": agent.comm_range},
+            {
+                "position": list(agent.position),
+                "comm_range": agent.comm_range,
+                "attack_type": agent.attack_type.value,
+            },
         )
 
     if jammed:
@@ -91,14 +114,19 @@ def run_integrated_simulation(
         print("=== PS07-SAFER Integrated Simulation (Module C Mesh -> Module B SAFEREngine) ===")
 
     for tick in range(1, ticks + 1):
+        if progress_callback is not None:
+            progress_callback({"current_tick": tick, "stage": "agent_observations"})
         logical_ts = base_time + timedelta(seconds=tick)
         net.update_topology(agents)
         dropped_before_broadcast = net.total_dropped
 
         # 1. Agents broadcast observations over the decentralized mesh
         for aid, agent in agents.items():
-            # Simulate a spoofed outlier from A6
-            value_x = 900.0 if aid == "A6" else 350.0 + (tick % 3) * 0.8
+            value_x = (
+                900.0
+                if agent.attack_type is AttackType.BYZANTINE
+                else 350.0 + (tick % 3) * 0.8
+            )
             est = (value_x, 220.0)
             obs = Observation(
                 agent_id=aid,
@@ -122,6 +150,8 @@ def run_integrated_simulation(
                 timestamp=base_time + timedelta(seconds=tick),
             )
             net.broadcast(tick, agent, obs, est, agents)
+        if progress_callback is not None:
+            progress_callback({"current_tick": tick, "stage": "network_communication"})
 
         dropped_after_broadcast = net.total_dropped
         dropped_this_tick = dropped_after_broadcast - dropped_before_broadcast
@@ -181,6 +211,7 @@ def run_integrated_simulation(
                         "sensor_type": obs.sensor_type.value,
                         "sensor_sigma": float(obs.uncertainty_sigma),
                         "y": float(obs.estimated_pos[1]),
+                        "source_attack_type": agents[obs.agent_id].attack_type.value,
                     },
                     reporting_agent_id=obs.agent_id,
                     provenance_source=f"sensor_{obs.agent_id}_{obs.sensor_type.value}",
@@ -192,6 +223,8 @@ def run_integrated_simulation(
                 engine.submit_evidence(record)
                 submitted_this_tick += 1
 
+        if progress_callback is not None:
+            progress_callback({"current_tick": tick, "stage": "evidence_assessment"})
         current_evidence = engine.get_evidence()
         due_evidence = [
             record
@@ -293,9 +326,13 @@ def run_integrated_simulation(
                 }
             )
 
+        if progress_callback is not None:
+            progress_callback({"current_tick": tick, "stage": "trust_updates"})
         # 4. Run LIBRA reconciliation for this tick
         decision = engine.reconcile(logical_timestamp=logical_ts)
         decision_history.append(decision.model_dump(mode="json"))
+        if progress_callback is not None:
+            progress_callback({"current_tick": tick, "stage": "decision_reconciliation"})
         true_estimate = 350.0
         safer_estimate = (
             float(decision.estimate)
@@ -338,7 +375,7 @@ def run_integrated_simulation(
         sender="mesh",
         receiver=None,
         delivery_status="summary",
-        packet_loss=max(0.0, 1.0 - float(metrics["packet_delivery_ratio"])),
+        packet_loss=metrics["packet_loss_ratio"],
         jamming={"enabled": jammed},
         partitions=int(metrics["partitions"]),
     )
@@ -379,7 +416,7 @@ def run_integrated_simulation(
                 "sender": "mesh",
                 "receiver": None,
                 "delivery_status": "summary",
-                "packet_loss": max(0.0, 1.0 - float(metrics["packet_delivery_ratio"])),
+                "packet_loss": metrics["packet_loss_ratio"],
                 "jamming": {"enabled": jammed},
                 "partition_count": int(metrics["partitions"]),
                 "timestamp": (base_time + timedelta(seconds=ticks)).isoformat(),
@@ -398,6 +435,8 @@ def run_integrated_simulation(
                 "sensor_type": agent.sensor_type.value,
                 "position": list(agent.position),
                 "communication_range": agent.comm_range,
+                "attack_type": agent.attack_type.value,
+                "is_byzantine": agent.attack_type is AttackType.BYZANTINE,
             }
             for aid, agent in sorted(agents.items())
         ],

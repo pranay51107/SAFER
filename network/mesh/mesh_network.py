@@ -158,11 +158,16 @@ class DecentralizedMeshNetwork:
             inbox.setdefault(msg.receiver_id, []).append(msg)
         return inbox
 
-    def get_metrics(self) -> Dict[str, float]:
-        pdr = (self.total_delivered / self.total_sent) if self.total_sent > 0 else 1.0
+    def get_metrics(self) -> Dict[str, float | int | None]:
+        pdr = self.total_delivered / self.total_sent if self.total_sent > 0 else None
+        packet_loss = self.total_dropped / self.total_sent if self.total_sent > 0 else None
         partitions = nx.number_connected_components(self.graph) if len(self.graph) > 0 else 0
         return {
-            "packet_delivery_ratio": round(pdr, 3),
+            "packet_delivery_ratio": round(pdr, 3) if pdr is not None else None,
+            "packet_loss_ratio": round(packet_loss, 3) if packet_loss is not None else None,
+            "total_sent": self.total_sent,
+            "total_delivered": self.total_delivered,
+            "total_dropped": self.total_dropped,
             "total_bytes": self.total_bytes,
             "total_throttled": self.total_throttled,
             "partitions": partitions,

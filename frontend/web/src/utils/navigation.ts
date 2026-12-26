@@ -23,3 +23,7 @@ export const navigationItems: NavigationItem[] = [
 export function navigationForRole(role: UserRole): NavigationItem[] {
   return navigationItems.filter((item) => item.roles.includes(role));
 }
+
+export function defaultPathForRole(role: UserRole): string {
+  return navigationForRole(role)[0]?.path ?? "/";
+}

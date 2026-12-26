@@ -96,9 +96,12 @@ class SimulationRunService:
         request: RunCreateRequest,
         run_type: str,
     ) -> None:
+        existing_configuration = RunCreateRequest.model_validate(
+            existing.get("configuration", {})
+        ).model_dump(mode="json")
         if (
             existing.get("run_type") != run_type
-            or existing.get("configuration") != request.model_dump(mode="json")
+            or existing_configuration != request.model_dump(mode="json")
         ):
             raise IdempotencyConflictError(
                 "Idempotency key was already used for a different request"
@@ -113,23 +116,60 @@ class SimulationRunService:
         run_id = run["run_id"]
         request_id = run.get("request_id")
         try:
+            started_at = datetime.now(timezone.utc)
             if not self.database.update_run(
                 run_id,
                 principal,
-                {"status": "running", "started_at": datetime.now(timezone.utc)},
+                {
+                    "status": "running",
+                    "started_at": started_at,
+                    "progress": {
+                        "current_simulation": request.run_index,
+                        "total_simulations": request.run_count,
+                        "current_tick": 0,
+                        "total_ticks": request.ticks,
+                        "stage": "initializing",
+                        "updated_at": started_at.isoformat(),
+                    },
+                },
             ):
                 raise RuntimeError("Run status transition could not be persisted")
             logger.info("simulation_started request_id=%s run_id=%s", request_id, run_id)
             isolated_persistence = PersistenceManager(PersistenceConfig(enabled=False))
+
+            def update_progress(progress: dict[str, Any]) -> None:
+                progress_record = {
+                    "current_simulation": request.run_index,
+                    "total_simulations": request.run_count,
+                    "total_ticks": request.ticks,
+                    **progress,
+                    "updated_at": datetime.now(timezone.utc).isoformat(),
+                }
+                if not self.database.update_run(
+                    run_id,
+                    principal,
+                    {"progress": progress_record},
+                ):
+                    raise RuntimeError("Run progress could not be persisted")
+
             result = run_integrated_simulation(
                 ticks=request.ticks,
                 jammed=request.jamming_enabled,
                 seed=request.seed,
+                num_agents=request.total_agents,
+                byzantine_agents=request.byzantine_agents,
+                progress_callback=update_progress,
                 persistence=isolated_persistence,
                 write_output=False,
                 verbose=False,
             )
             serialized_result = json.loads(json.dumps(result, allow_nan=False))
+            update_progress(
+                {
+                    "current_tick": request.ticks,
+                    "stage": "result_persistence",
+                }
+            )
             if not self.database.update_run(
                 run_id,
                 principal,

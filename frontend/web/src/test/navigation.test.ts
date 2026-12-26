@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { navigationForRole } from "../utils/navigation";
+import { defaultPathForRole, navigationForRole } from "../utils/navigation";
 
 describe("role-based navigation", () => {
   it("does not expose operational evidence or simulation controls to administrators", () => {
@@ -13,5 +13,9 @@ describe("role-based navigation", () => {
     const paths = navigationForRole("RESEARCHER").map((item) => item.path);
     expect(paths).toContain("/experiments");
     expect(paths).not.toContain("/simulations");
+  });
+
+  it("uses a page the administrator can access for home and denied-route redirects", () => {
+    expect(defaultPathForRole("ADMINISTRATOR")).toBe("/reports");
   });
 });

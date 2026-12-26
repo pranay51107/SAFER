@@ -39,4 +39,25 @@ describe("API access token handling", () => {
       "Bearer test-access-token",
     );
   });
+
+  it("preserves safe validation details for the form to display", async () => {
+    const fetchMock = vi.fn().mockResolvedValue(
+      new Response(JSON.stringify({
+        error: "invalid_request",
+        message: "Request validation failed",
+        request_id: "request-test",
+        details: [{ field: "byzantine_agents", message: "The supplied fields are inconsistent." }],
+      }), {
+        status: 422,
+        headers: { "Content-Type": "application/json" },
+      }),
+    );
+    vi.stubGlobal("fetch", fetchMock);
+
+    await expect(apiRequest("/simulations", "test-access-token")).rejects.toMatchObject({
+      name: "ApiError",
+      status: 422,
+      details: [{ field: "byzantine_agents", message: "The supplied fields are inconsistent." }],
+    } satisfies Partial<ApiError>);
+  });
 });

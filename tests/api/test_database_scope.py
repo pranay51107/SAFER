@@ -20,6 +20,10 @@ class Collection:
     def __init__(self):
         self.query = None
 
+    def find_one(self, query, _projection=None):
+        self.query = query
+        return None
+
     def count_documents(self, query):
         self.query = query
         return 0
@@ -56,6 +60,28 @@ def test_run_history_query_is_scoped_to_owner_and_organization():
     assert total == 0
     assert database.database.collection.query["owner_id"] == "auth0|one"
     assert database.database.collection.query["organization_id"] == "org-one"
+
+
+def test_single_run_lookup_is_scoped_to_owner_and_organization():
+    database = ApiDatabase(ApiSettings())
+    database.database = FakeMongoDatabase()
+    database.status = "connected"
+    principal = ApiPrincipal(
+        subject="auth0|one",
+        email="one@example.com",
+        role=UserRole.OPERATIONS_CONTROLLER,
+        organization_id="org-one",
+        permissions=ROLE_PERMISSIONS[UserRole.OPERATIONS_CONTROLLER],
+    )
+
+    run = database.get_owned_run("run-one", principal)
+
+    assert run is None
+    assert database.database.collection.query == {
+        "run_id": "run-one",
+        "owner_id": "auth0|one",
+        "organization_id": "org-one",
+    }
 
 
 def test_disabled_and_unknown_accounts_are_rejected_without_email_fallback():

@@ -20,6 +20,50 @@ from backend.api.run_service import SimulationRunService
 from backend.api.settings import ApiSettings
 
 REQUEST_ID_PATTERN = re.compile(r"^[A-Za-z0-9._:-]{1,80}$")
+VALIDATION_FIELD_PATTERN = re.compile(r"^[A-Za-z][A-Za-z0-9_.-]{0,79}$")
+VALIDATION_MESSAGES = {
+    "missing": "This field is required.",
+    "int_parsing": "Enter a whole number.",
+    "int_type": "Enter a whole number.",
+    "int_from_float": "Enter a whole number.",
+    "bool_parsing": "Enter true or false.",
+    "bool_type": "Enter true or false.",
+    "float_parsing": "Enter a valid number.",
+    "float_type": "Enter a valid number.",
+    "greater_than_equal": "Value is below the allowed minimum.",
+    "greater_than": "Value is below the allowed minimum.",
+    "less_than_equal": "Value exceeds the allowed maximum.",
+    "less_than": "Value exceeds the allowed maximum.",
+    "extra_forbidden": "This field is not supported.",
+    "string_too_long": "Text exceeds the allowed length.",
+    "string_too_short": "Text is shorter than the required length.",
+    "string_pattern_mismatch": "Text does not match the required format.",
+    "value_error": "The supplied fields are inconsistent.",
+}
+
+
+def _safe_validation_details(exc: RequestValidationError) -> list[dict[str, str]]:
+    details = []
+    for error in exc.errors():
+        location = error.get("loc", ())
+        field_parts = []
+        for part in location:
+            if part in {"body", "query", "path", "header"}:
+                continue
+            safe_part = str(part)
+            if safe_part.isdigit() or VALIDATION_FIELD_PATTERN.fullmatch(safe_part):
+                field_parts.append(safe_part)
+        field = ".".join(field_parts) or "request"
+        details.append(
+            {
+                "field": field,
+                "message": VALIDATION_MESSAGES.get(
+                    str(error.get("type", "")),
+                    "The value is invalid.",
+                ),
+            }
+        )
+    return details
 
 
 def create_app(settings: ApiSettings | None = None, database: ApiDatabase | None = None) -> FastAPI:
@@ -96,7 +140,7 @@ def create_app(settings: ApiSettings | None = None, database: ApiDatabase | None
         headers = dict(exc.headers or {})
         return JSONResponse(
             status_code=exc.status_code,
-            content=error.model_dump(mode="json"),
+            content=error.model_dump(mode="json", exclude_none=True),
             headers=headers,
         )
 
@@ -109,11 +153,16 @@ def create_app(settings: ApiSettings | None = None, database: ApiDatabase | None
             error="invalid_request",
             message="Request validation failed",
             request_id=getattr(request.state, "request_id", None),
+            details=(
+                _safe_validation_details(exc)
+                if config.environment.lower() in {"dev", "development", "test"}
+                else None
+            ),
         )
         logger.info("request_validation_failed request_id=%s", error.request_id)
         return JSONResponse(
             status_code=422,
-            content=error.model_dump(mode="json"),
+            content=error.model_dump(mode="json", exclude_none=True),
         )
 
     @app.exception_handler(Exception)
@@ -125,7 +174,10 @@ def create_app(settings: ApiSettings | None = None, database: ApiDatabase | None
             message="An unexpected server error occurred",
             request_id=request_id,
         )
-        return JSONResponse(status_code=500, content=error.model_dump(mode="json"))
+        return JSONResponse(
+            status_code=500,
+            content=error.model_dump(mode="json", exclude_none=True),
+        )
 
     @app.get("/healthz")
     async def health() -> dict[str, str]:

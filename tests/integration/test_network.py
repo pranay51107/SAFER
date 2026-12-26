@@ -67,3 +67,20 @@ def test_mesh_delivery_and_jamming():
         all_agents=agents,
     )
     assert sent_jammed == 0
+
+
+def test_packet_metrics_distinguish_dropped_packets_from_in_flight_messages():
+    net = DecentralizedMeshNetwork(seed=7)
+    assert net.get_metrics()["packet_delivery_ratio"] is None
+    assert net.get_metrics()["packet_loss_ratio"] is None
+
+    net.total_sent = 4
+    net.total_delivered = 2
+    net.total_dropped = 1
+    metrics = net.get_metrics()
+
+    assert metrics["packet_delivery_ratio"] == 0.5
+    assert metrics["packet_loss_ratio"] == 0.25
+    assert metrics["total_sent"] == 4
+    assert metrics["total_delivered"] == 2
+    assert metrics["total_dropped"] == 1

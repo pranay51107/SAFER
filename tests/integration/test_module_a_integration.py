@@ -149,7 +149,8 @@ def test_jamming_or_packet_loss_is_reported_by_module_c():
     adapter.sync_module_c_neighbors(mesh, comm_range=100.0)
 
     metrics = mesh.get_metrics()
-    assert metrics["packet_delivery_ratio"] == 1.0
+    assert metrics["packet_delivery_ratio"] is None
+    assert metrics["packet_loss_ratio"] is None
 
     mesh.add_jamming_zone(50.0, 50.0, radius=100.0, drop_boost=1.0)
     from backend.core.models import (

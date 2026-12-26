@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import logging
+import re
 import uuid
 from datetime import datetime, timezone
 from typing import Any
@@ -314,6 +315,7 @@ class ApiDatabase:
         page_size: int,
         item_filter: dict[str, Any] | None = None,
         run_type: str | None = None,
+        search: str | None = None,
     ) -> tuple[list[dict[str, Any]], int]:
         if result_key not in {"agents", "evidence", "validations", "decisions", "network_events"}:
             raise ValueError("Unsupported run result")
@@ -338,6 +340,26 @@ class ApiDatabase:
                     }
                 }
             )
+        if search and search.strip():
+            if result_key != "evidence":
+                raise ValueError("Text search is supported only for evidence records")
+            pattern = re.escape(search.strip())
+            pipeline.append(
+                {
+                    "$match": {
+                        "$or": [
+                            {f"result.{result_key}.{field}": {"$regex": pattern, "$options": "i"}}
+                            for field in (
+                                "id",
+                                "reporting_agent_id",
+                                "provenance_source",
+                                "metadata.sensor_type",
+                                "metadata.target_id",
+                            )
+                        ]
+                    }
+                }
+            )
         base_pipeline = [*pipeline, {"$count": "total"}]
         count_rows = list(self.require_database()["safer_api_runs"].aggregate(base_pipeline))
         total = count_rows[0]["total"] if count_rows else 0
@@ -348,10 +370,17 @@ class ApiDatabase:
                         "_id": 0,
                         "run_id": 1,
                         "created_at": 1,
+                        "completed_at": 1,
                         "item": f"$result.{result_key}",
                     }
                 },
-                {"$sort": {"created_at": DESCENDING}},
+                {
+                    "$sort": {
+                        "completed_at": DESCENDING,
+                        "created_at": DESCENDING,
+                        "run_id": DESCENDING,
+                    }
+                },
                 {"$skip": (page - 1) * page_size},
                 {"$limit": page_size},
             ]
@@ -386,6 +415,7 @@ class ApiDatabase:
                     "_id": 0,
                     "run_id": 1,
                     "created_at": 1,
+                    "completed_at": 1,
                     "item": f"$result.{result_key}",
                 }
             },
@@ -438,7 +468,7 @@ class ApiDatabase:
         total = counted[0]["total"] if counted else 0
         pipeline.extend(
             [
-                {"$sort": {"timestamp": DESCENDING}},
+                {"$sort": {"timestamp": DESCENDING, "run_id": DESCENDING}},
                 {"$skip": (page - 1) * page_size},
                 {"$limit": page_size},
             ]

@@ -1,0 +1,23 @@
+ backend/api/app.py                             |  58 [32m+[m[31m-[m
+ backend/api/database.py                        |  34 [32m+[m[31m-[m
+ backend/api/models.py                          |  62 [32m++[m[31m-[m
+ backend/api/routes.py                          |  73 [32m++[m[31m-[m
+ backend/api/run_service.py                     |  44 [32m+[m[31m-[m
+ frontend/web/src/components/ProtectedRoute.tsx |   5 [32m+[m[31m-[m
+ frontend/web/src/layouts/AppLayout.tsx         |   4 [32m+[m[31m-[m
+ frontend/web/src/pages/Pages.tsx               | 743 [32m++++++++++++++++++++[m[31m-----[m
+ frontend/web/src/services/api.ts               |  15 [32m+[m
+ frontend/web/src/styles.css                    |  15 [32m+[m
+ frontend/web/src/test/api.test.ts              |  21 [32m+[m
+ frontend/web/src/test/navigation.test.ts       |   6 [32m+[m[31m-[m
+ frontend/web/src/types/api.ts                  |  29 [32m+[m[31m-[m
+ frontend/web/src/utils/navigation.ts           |   4 [32m+[m
+ network/mesh/mesh_network.py                   |  11 [32m+[m[31m-[m
+ run_integrated.py                              |  61 [32m+[m[31m-[m
+ tests/api/test_app.py                          | 388 [32m++++++++++++[m[31m-[m
+ tests/api/test_database_scope.py               |  26 [32m+[m
+ tests/api/test_run_service.py                  |  61 [32m+[m[31m-[m
+ tests/integration/test_api_simulation_flow.py  |  39 [32m++[m
+ tests/integration/test_module_a_integration.py |   3 [32m+[m[31m-[m
+ tests/integration/test_network.py              |  19 [32m+[m[31m-[m
+ 22 files changed, 1523 insertions(+), 198 deletions(-)
