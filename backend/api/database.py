@@ -5,14 +5,36 @@ import re
 import uuid
 from datetime import datetime, timezone
 from typing import Any
+from urllib.parse import unquote, urlsplit
 
 from pymongo import ASCENDING, DESCENDING, MongoClient
 from pymongo.errors import DuplicateKeyError, PyMongoError
+from pymongo.uri_parser import parse_uri
 
 from backend.api.models import ApiPrincipal
 from backend.api.settings import ApiSettings
 
 logger = logging.getLogger("safer.api.database")
+MONGODB_URI_PATTERN = re.compile(r"mongodb(?:\+srv)?://[^\s\"'<>]+", re.IGNORECASE)
+CREDENTIAL_VALUE_PATTERN = re.compile(
+    r"(?i)\b(password|passwd|pwd|token|secret|username|user)\s*([=:])\s*"
+    r"(\"[^\"]*\"|'[^']*'|[^,\s;}\]]+)"
+)
+
+
+def _safe_connection_error(exc: Exception, uri: str) -> str:
+    message = MONGODB_URI_PATTERN.sub("mongodb://[REDACTED]", str(exc))
+    try:
+        parsed_uri = urlsplit(uri)
+        credentials = [parsed_uri.username, parsed_uri.password]
+    except ValueError:
+        credentials = []
+    for credential in credentials:
+        if credential:
+            for candidate in {credential, unquote(credential)}:
+                message = message.replace(candidate, "[REDACTED]")
+    message = CREDENTIAL_VALUE_PATTERN.sub(r"\1\2[REDACTED]", message)
+    return message[:500] or "No diagnostic message available"
 
 
 class ApiDatabase:
@@ -33,11 +55,19 @@ class ApiDatabase:
             self.status = "disabled"
             return False
         try:
+            parsed_uri = parse_uri(self.settings.mongo_uri, warn=False)
             tls = (
                 self.settings.mongo_tls
                 or self.settings.mongo_uri.startswith("mongodb+srv://")
                 or self.settings.environment == "production"
             )
+            client_options: dict[str, Any] = {}
+            if (
+                self.settings.mongo_uri.startswith("mongodb+srv://")
+                and parsed_uri.get("username")
+                and "authSource" not in parsed_uri.get("options", {})
+            ):
+                client_options["authSource"] = "admin"
             self.client = MongoClient(
                 self.settings.mongo_uri,
                 appname="SAFER-API",
@@ -47,6 +77,7 @@ class ApiDatabase:
                 maxPoolSize=self.settings.mongo_max_pool_size,
                 minPoolSize=0,
                 retryWrites=True,
+                **client_options,
             )
             self.client.admin.command("ping")
             self.database = self.client[self.settings.mongo_database]
@@ -55,7 +86,11 @@ class ApiDatabase:
             return True
         except (PyMongoError, TypeError, ValueError) as exc:
             self.status = "unavailable"
-            logger.error("API database connection failed (%s)", type(exc).__name__)
+            logger.error(
+                "API database connection failed error_class=%s message=%s",
+                type(exc).__name__,
+                _safe_connection_error(exc, self.settings.mongo_uri),
+            )
             self.close()
             return False
 

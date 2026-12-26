@@ -1,5 +1,10 @@
 from __future__ import annotations
 
+import logging
+
+from pymongo.errors import OperationFailure
+
+import backend.api.database as database_module
 from backend.api.database import ApiDatabase
 from backend.api.models import ApiPrincipal, ROLE_PERMISSIONS, UserRole
 from backend.api.settings import ApiSettings
@@ -169,3 +174,141 @@ def test_environment_settings_resolve_app_env_and_atlas_uri(monkeypatch):
     assert settings.mongo_enabled is True
     assert settings.mongo_database == "safer_db"
     assert settings.mongo_uri.startswith("mongodb+srv://")
+
+
+def test_api_database_parses_uri_and_selects_configured_database(monkeypatch):
+    class Client:
+        admin = type("Admin", (), {"command": lambda _self, command: {"ok": 1}})()
+
+        def __getitem__(self, database_name):
+            selected_databases.append(database_name)
+            return object()
+
+        def close(self):
+            return None
+
+    selected_databases = []
+    options = {}
+    monkeypatch.setattr(
+        database_module,
+        "MongoClient",
+        lambda uri, **kwargs: (options.update(uri=uri, **kwargs) or Client()),
+    )
+    database = ApiDatabase(
+        ApiSettings(
+            mongo_enabled=True,
+            mongo_uri="mongodb://app-user:placeholder@localhost/uri_database",
+            mongo_database="safer_db",
+        )
+    )
+    monkeypatch.setattr(database, "_ensure_api_indexes", lambda: None)
+
+    assert database.connect() is True
+    assert selected_databases == ["safer_db"]
+    assert options["uri"].endswith("/uri_database")
+    assert database.database is not None
+    assert database.status == "connected"
+
+
+def test_atlas_uri_defaults_authentication_source_to_admin(monkeypatch):
+    class Client:
+        admin = type("Admin", (), {"command": lambda _self, command: {"ok": 1}})()
+
+        def __getitem__(self, _database_name):
+            return object()
+
+        def close(self):
+            return None
+
+    options = {}
+    monkeypatch.setattr(
+        database_module,
+        "parse_uri",
+        lambda _uri, warn=False: {"username": "app-user", "options": {}},
+    )
+    monkeypatch.setattr(
+        database_module,
+        "MongoClient",
+        lambda _uri, **kwargs: (options.update(kwargs) or Client()),
+    )
+    database = ApiDatabase(
+        ApiSettings(
+            mongo_enabled=True,
+            mongo_uri="mongodb+srv://app-user:placeholder@cluster.example/safer_db",
+            mongo_database="safer_db",
+        )
+    )
+    monkeypatch.setattr(database, "_ensure_api_indexes", lambda: None)
+
+    assert database.connect() is True
+    assert options["authSource"] == "admin"
+
+
+def test_atlas_uri_preserves_explicit_authentication_source(monkeypatch):
+    class Client:
+        admin = type("Admin", (), {"command": lambda _self, command: {"ok": 1}})()
+
+        def __getitem__(self, _database_name):
+            return object()
+
+        def close(self):
+            return None
+
+    options = {}
+    monkeypatch.setattr(
+        database_module,
+        "parse_uri",
+        lambda _uri, warn=False: {
+            "username": "app-user",
+            "options": {"authSource": "custom-auth-db"},
+        },
+    )
+    monkeypatch.setattr(
+        database_module,
+        "MongoClient",
+        lambda _uri, **kwargs: (options.update(kwargs) or Client()),
+    )
+    database = ApiDatabase(
+        ApiSettings(
+            mongo_enabled=True,
+            mongo_uri="mongodb+srv://app-user:placeholder@cluster.example/safer_db?authSource=custom-auth-db",
+            mongo_database="safer_db",
+        )
+    )
+    monkeypatch.setattr(database, "_ensure_api_indexes", lambda: None)
+
+    assert database.connect() is True
+    assert "authSource" not in options
+
+
+def test_api_database_logs_sanitized_connection_failure(caplog, monkeypatch):
+    class Admin:
+        def command(self, _command):
+            raise OperationFailure(
+                "Authentication failed for "
+                "mongodb://uri-user:uri-password@cluster.example/safer_db "
+                "password=uri-password token=token-value"
+            )
+
+    class Client:
+        admin = Admin()
+
+        def close(self):
+            return None
+
+    monkeypatch.setattr(database_module, "MongoClient", lambda *_args, **_kwargs: Client())
+    database = ApiDatabase(
+        ApiSettings(
+            mongo_enabled=True,
+            mongo_uri="mongodb://uri-user:uri-password@cluster.example/safer_db",
+        )
+    )
+
+    with caplog.at_level(logging.ERROR, logger="safer.api.database"):
+        assert database.connect() is False
+
+    assert "error_class=OperationFailure" in caplog.text
+    assert "Authentication failed" in caplog.text
+    assert "[REDACTED]" in caplog.text
+    for secret in ("uri-user", "uri-password", "cluster.example", "token-value"):
+        assert secret not in caplog.text

@@ -94,6 +94,11 @@ MongoDB is not reset or rewritten during authentication setup.
 Use an Atlas database user with the minimum required privileges on `safer_db`.
 Restrict network access to the application network.
 
+The API selects the database named by `MONGODB_DATABASE`, regardless of the
+database path in `MONGODB_URI`. For credentialed `mongodb+srv://` Atlas URIs,
+the API uses `authSource=admin` when the URI does not specify an authentication
+source; an explicit URI `authSource` is preserved.
+
 ## Security notes
 
 - Access tokens are short-lived and bearer-authenticated.
